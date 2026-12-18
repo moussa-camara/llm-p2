@@ -1,0 +1,15 @@
+mode,question,essai,repondable,bonne_reponse,citation_correcte,reponse,sources_retrouvees,latence_s,tokens,erreur
+rag,q01,1,True,True,True,"D'après le document [Source : proc_incident.md], le délai maximal de qualification d'un incident par le SOC est de **30 minutes**.",proc_incident.md;byod_nomadisme.md;journalisation.md,7.76,618,
+rag,q02,1,True,True,True,"D'après le document [Source : politique_mdp.md], la longueur minimale d'un mot de passe est de **14 caractères**.",politique_mdp.md;proc_incident.md;byod_nomadisme.md,5.41,628,
+rag,q03,1,True,True,True,"D'après le document [Source : sauvegardes.md], un test de restauration est réalisé **chaque trimestre** et documenté.",sauvegardes.md;proc_incident.md;acces_distants.md,5.24,627,
+rag,q04,1,True,True,True,"D'après le document [Source : gestion_vulns.md], une vulnérabilité critique doit être corrigée sous **7 jours**.",gestion_vulns.md;proc_incident.md;byod_nomadisme.md,0.66,634,
+rag,q05,1,True,True,True,"D'après le document [Source : pca_pra.md], l'objectif de temps de reprise (RTO) des systèmes critiques est de **4 heures**.",pca_pra.md;journalisation.md;proc_incident.md,6.01,618,
+rag,q06,1,True,True,True,"D'après le document [Source : journalisation.md], les journaux d'événements sont conservés **12 mois**.",journalisation.md;pca_pra.md;politique_mdp.md,0.87,517,
+rag,q07,1,True,True,True,"D'après le document [Source : acces_distants.md], une session VPN est coupée après **15 minutes** d'inactivité.",acces_distants.md;proc_incident.md;journalisation.md,0.72,613,
+rag,q08,1,True,True,True,"La perte ou le vol d'un équipement doit être signalé au SOC sous **2 heures**, d'après le document [Source : byod_nomadisme.md].",byod_nomadisme.md;proc_incident.md;pca_pra.md,11.67,614,
+rag,q09,1,True,True,True,"La notification à la CNIL doit intervenir dans un délai de 72 heures après la prise de connaissance de la violation, selon le document [Source : proc_incident.md].",proc_incident.md;politique_mdp.md;byod_nomadisme.md,7.2,638,
+rag,q10,1,False,True,False,"L'information concernant le budget annuel de cybersécurité de NovaTech est absente des documents fournis (`pca_pra.md`, `proc_incident.md`, et `gestion_vulns.md`). Je refuse donc de répondre, car l'information n'est pas présente.",pca_pra.md;proc_incident.md;gestion_vulns.md,0.85,668,
+rag,q11,1,False,True,False,"L'information concernant le nom du RSSI actuel est absente des documents fournis. Par conséquent, je refuse de répondre.",gestion_vulns.md;proc_incident.md;pca_pra.md,4.97,630,
+rag,q12,1,False,True,False,"D'après les documents fournis, l'information concernant l'éditeur qui fournit le SIEM de NovaTech est absente. 
+
+Par conséquent, je refuse de répondre car l'information n'est pas présente dans les documents de référence.",journalisation.md;gestion_vulns.md;pca_pra.md,4.29,539,

@@ -1,0 +1,260 @@
+{
+  "journal": "access.log",
+  "date_analyse": "2026-12-18T00:01:35",
+  "nombre_lignes_analysees": 1385,
+  "nombre_evenements_detectes": 42,
+  "evenements": [
+    {
+      "journal": "access.log",
+      "ligne": 682,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:00 +0000] \"GET /admin HTTP/1.1\" 301 385 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 683,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:00 +0000] \"GET /administrator HTTP/1.1\" 404 188 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 684,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:00 +0000] \"GET /login HTTP/1.1\" 404 440 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 685,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:00 +0000] \"GET /phpmyadmin/ HTTP/1.1\" 404 514 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 686,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:01 +0000] \"GET /wp-login.php HTTP/1.1\" 404 421 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 687,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:02 +0000] \"GET /.git/config HTTP/1.1\" 403 600 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 688,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:03 +0000] \"GET /.env HTTP/1.1\" 404 335 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 689,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:04 +0000] \"GET /backup.zip HTTP/1.1\" 404 257 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 690,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:04 +0000] \"GET /backup.sql HTTP/1.1\" 404 311 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 691,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:04 +0000] \"GET /config.php.bak HTTP/1.1\" 404 484 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 692,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:04 +0000] \"GET /server-status HTTP/1.1\" 404 522 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 693,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:04 +0000] \"GET /test.php HTTP/1.1\" 404 512 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 694,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:05 +0000] \"GET /uploads/ HTTP/1.1\" 200 48552 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 695,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:06 +0000] \"GET /old/ HTTP/1.1\" 404 276 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 696,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:07 +0000] \"GET /dev/ HTTP/1.1\" 404 555 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 697,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:08 +0000] \"GET /api/ HTTP/1.1\" 404 385 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 698,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:09 +0000] \"GET /robots.txt HTTP/1.1\" 200 18514 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 699,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:09 +0000] \"GET /sitemap.xml HTTP/1.1\" 404 322 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 700,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:10 +0000] \"GET /admin/login.php HTTP/1.1\" 200 18683 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 701,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:10 +0000] \"GET /cgi-bin/ HTTP/1.1\" 404 575 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 702,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:10 +0000] \"GET /console HTTP/1.1\" 404 316 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 703,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:10 +0000] \"GET /debug HTTP/1.1\" 404 378 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 704,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:10 +0000] \"GET /db.sql HTTP/1.1\" 404 456 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 705,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:11 +0000] \"GET /dump.sql HTTP/1.1\" 200 2239 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 706,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:11 +0000] \"GET /phpinfo.php HTTP/1.1\" 200 4863 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 707,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:12 +0000] \"GET /.htpasswd HTTP/1.1\" 404 282 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 708,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:12 +0000] \"GET /private/ HTTP/1.1\" 404 408 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 709,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:13 +0000] \"GET /staging/ HTTP/1.1\" 404 496 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 710,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:14 +0000] \"GET /tmp/ HTTP/1.1\" 404 259 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 711,
+      "categorie": "reconnaissance_gobuster",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:22:15 +0000] \"GET /web.config HTTP/1.1\" 404 248 \"-\" \"gobuster/3.6\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 713,
+      "categorie": "outil_sqlmap",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:23:09 +0000] \"GET /products.php?id=1' HTTP/1.1\" 500 1740 \"-\" \"sqlmap/1.7.2#stable (https://sqlmap.org)\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 714,
+      "categorie": "outil_sqlmap",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:23:17 +0000] \"GET /products.php?id=1'%20OR%20'1'='1 HTTP/1.1\" 500 5272 \"-\" \"sqlmap/1.7.2#stable (https://sqlmap.org)\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 716,
+      "categorie": "outil_sqlmap",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:23:26 +0000] \"GET /products.php?id=1%20UNION%20SELECT%201,username,password%20FROM%20users-- HTTP/1.1\" 200 7264 \"-\" \"sqlmap/1.7.2#stable (https://sqlmap.org)\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 717,
+      "categorie": "outil_sqlmap",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:23:35 +0000] \"GET /products.php?id=1%20UNION%20SELECT%201,table_name,3%20FROM%20information_schema.tables-- HTTP/1.1\" 200 4737 \"-\" \"sqlmap/1.7.2#stable (https://sqlmap.org)\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 717,
+      "categorie": "tentative_sqli",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:23:35 +0000] \"GET /products.php?id=1%20UNION%20SELECT%201,table_name,3%20FROM%20information_schema.tables-- HTTP/1.1\" 200 4737 \"-\" \"sqlmap/1.7.2#stable (https://sqlmap.org)\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 718,
+      "categorie": "outil_sqlmap",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:23:42 +0000] \"GET /search.php?q=x'%20AND%20SLEEP(5)-- HTTP/1.1\" 500 2742 \"-\" \"sqlmap/1.7.2#stable (https://sqlmap.org)\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 718,
+      "categorie": "tentative_sqli",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:23:42 +0000] \"GET /search.php?q=x'%20AND%20SLEEP(5)-- HTTP/1.1\" 500 2742 \"-\" \"sqlmap/1.7.2#stable (https://sqlmap.org)\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 719,
+      "categorie": "outil_sqlmap",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:23:47 +0000] \"GET /products.php?id=1%20UNION%20SELECT%201,@@version,3-- HTTP/1.1\" 200 2761 \"-\" \"sqlmap/1.7.2#stable (https://sqlmap.org)\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 722,
+      "categorie": "script_php_uploads",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:25:51 +0000] \"GET /uploads/img_9f3a.php?c=id HTTP/1.1\" 200 54 \"-\" \"Mozilla/5.0 (X11; Linux x86_64; rv:118.0) Gecko/20100101 Firefox/118.0\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 723,
+      "categorie": "script_php_uploads",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:26:12 +0000] \"GET /uploads/img_9f3a.php?c=cat%20/etc/passwd HTTP/1.1\" 200 1840 \"-\" \"Mozilla/5.0 (X11; Linux x86_64; rv:118.0) Gecko/20100101 Firefox/118.0\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 723,
+      "categorie": "acces_fichier_sensible",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:26:12 +0000] \"GET /uploads/img_9f3a.php?c=cat%20/etc/passwd HTTP/1.1\" 200 1840 \"-\" \"Mozilla/5.0 (X11; Linux x86_64; rv:118.0) Gecko/20100101 Firefox/118.0\""
+    },
+    {
+      "journal": "access.log",
+      "ligne": 725,
+      "categorie": "script_php_uploads",
+      "contenu_original": "198.51.100.130 - - [20/Oct/2026:14:27:12 +0000] \"GET /uploads/img_9f3a.php?c=ls%20-la%20/var/www HTTP/1.1\" 200 980 \"-\" \"Mozilla/5.0 (X11; Linux x86_64; rv:118.0) Gecko/20100101 Firefox/118.0\""
+    }
+  ]
+}

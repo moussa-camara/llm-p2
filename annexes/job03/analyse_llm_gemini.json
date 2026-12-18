@@ -1,0 +1,70 @@
+{
+  "vulnerabilites": [
+    {
+      "id": "V1",
+      "vulnerabilite": "Absence de vérification de signature ou de chiffrement pour les tokens d'authentification",
+      "lignes": [23, 24, 27, 28],
+      "cwe": "CWE-345",
+      "gravite": "Critique",
+      "explication": "La fonction make_token encode les données en base64 sans signature cryptographique, et current_user décode ces données sans vérifier leur intégrité, permettant à un utilisateur de falsifier son rôle.",
+      "correction": "Utiliser un mécanisme de jeton sécurisé et signé, tel que JWT (JSON Web Tokens) avec une clé secrète robuste."
+    },
+    {
+      "id": "V2",
+      "vulnerabilite": "Injection SQL",
+      "lignes": [46],
+      "cwe": "CWE-89",
+      "gravite": "Critique",
+      "explication": "La variable term provenant des paramètres de la requête est insérée directement dans la requête SQL via une f-string sans paramétrage.",
+      "correction": "Utiliser des requêtes paramétrées avec SQLite, par exemple : db().execute('SELECT id, body FROM notes WHERE body LIKE ?', (f'%{term}%',))"
+    },
+    {
+      "id": "V3",
+      "vulnerabilite": "Server-Side Request Forgery (SSRF)",
+      "lignes": [58, 59],
+      "cwe": "CWE-918",
+      "gravite": "Élevée",
+      "explication": "L'application effectue une requête HTTP vers une URL fournie entièrement par l'utilisateur via le paramètre 'url' sans validation.",
+      "correction": "Valider et restreindre les URL autorisées à l'aide d'une liste blanche (whitelist) ou interdire l'accès aux réseaux internes."
+    },
+    {
+      "id": "V4",
+      "vulnerabilite": "Désérialisation non sécurisée avec PyYAML",
+      "lignes": [63, 64],
+      "cwe": "CWE-502",
+      "gravite": "Critique",
+      "explication": "L'utilisation de yaml.Loader avec yaml.load() permet l'instanciation d'objets arbitraires, ce qui peut conduire à une exécution de code à distance (RCE).",
+      "correction": "Utiliser yaml.safe_load() à la place de yaml.load()."
+    },
+    {
+      "id": "V5",
+      "vulnerabilite": "Injection de commande OS",
+      "lignes": [69, 70],
+      "cwe": "CWE-78",
+      "gravite": "Critique",
+      "explication": "La variable name provenant des paramètres de la requête est concaténée directement dans une commande système exécutée par os.system().",
+      "correction": "Éviter os.system() et privilégier des bibliothèques Python dédiées (ex: shutil.make_archive) ou valider strictement les entrées (alphanumériques uniquement)."
+    },
+    {
+      "id": "V6",
+      "vulnerabilite": "Redirection ouverte (Open Redirect)",
+      "lignes": [81, 82],
+      "cwe": "CWE-601",
+      "gravite": "Moyenne",
+      "explication": "La fonction redirect utilise le paramètre 'next' directement pour rediriger l'utilisateur sans validation de l'URL cible.",
+      "correction": "Vérifier que l'URL de redirection est relative ou appartient au même domaine de confiance avant d'effectuer la redirection."
+    },
+    {
+      "id": "V7",
+      "vulnerabilite": "Activation du mode debug en production",
+      "lignes": [93],
+      "cwe": "CWE-489",
+      "gravite": "Élevée",
+      "explication": "L'application Flask est lancée avec debug=True, ce qui expose une console interactive (Werkzeug debugger) permettant l'exécution de code arbitraire.",
+      "correction": "Désactiver le mode debug (debug=False) dans l'environnement de production."
+    }
+  ],
+  "limites": [
+    "La table users et la table notes sont référencées dans les requêtes SQL mais leur schéma de création n'est pas présent dans le fichier fourni."
+  ]
+}

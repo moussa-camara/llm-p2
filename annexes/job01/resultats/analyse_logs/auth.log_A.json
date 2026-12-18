@@ -1,0 +1,72 @@
+[
+  {
+    "journal": "auth.log",
+    "debut_ligne": 1,
+    "fin_ligne": 100,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [\n    {\n      \"description\": \"Attaque par force brute SSH suivie d'une compromission confirmée du compte backup (IP 203.0.113.99), puis d'actions post-exploitation incluant la création d'un utilisateur privilégié (helpdesk) ajouté au groupe sudo et l'ajout de clés SSH.\",\n      \"gravite\": \"critique\",\n      \"lignes\": [23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90]\n    },\n    {\n      \"description\": \"Multiples tentatives d'authentification SSH échouées provenant de diverses adresses IP (probable bruit de fond de balayage ou tentatives de force brute isolées).\",\n      \"gravite\": \"moyenne\",\n      \"lignes\": [3, 4, 5, 6, 7, 8, 9, 12, 13, 14, 15, 16, 17, 18, 21, 22, 91, 94, 95, 96, 97, 98, 99, 100]\n    }\n  ],\n  \"iocs\": [\n    {\n      \"type\": \"ip\",\n      \"valeur\": \"203.0.113.99\",\n      \"lignes\": [23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81],\n      \"contexte\": \"Origine d'une attaque par force brute massive menant à une authentification SSH réussie sur le compte backup, suivie d'une élévation de privilèges et d'actions de persistance.\"\n    },\n    {\n      \"type\": \"compte\",\n      \"valeur\": \"helpdesk\",\n      \"lignes\": [83, 84, 85, 86],\n      \"contexte\": \"Compte utilisateur créé de manière suspecte par le compte compromis 'backup' via sudo, puis ajouté au groupe sudo et doté d'une clé SSH.\"\n    }\n  ],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Ouverture et fermeture de sessions CRON planifiées par root.\",\n      \"indicateurs\": [\"CRON\"],\n      \"lignes\": [1, 2, 10, 11, 19, 20, 92, 93]\n    }\n  ],\n  \"incertitudes\": []\n}",
+    "json_valide": true,
+    "latence_s": 9.77,
+    "usage": {
+      "completion_tokens": 1046,
+      "prompt_tokens": 6387,
+      "total_tokens": 7433
+    }
+  },
+  {
+    "journal": "auth.log",
+    "debut_ligne": 101,
+    "fin_ligne": 200,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [\n    {\n      \"description\": \"Campagne de tentatives d'authentification SSH échouées multiples provenant de diverses adresses IP ciblant des utilisateurs invalides ou réels.\",\n      \"gravite\": \"moyenne\",\n      \"lignes\": [103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 118, 119, 120, 121, 122, 123, 124, 125, 126, 129, 130, 131, 137, 138, 139, 140, 141, 142, 145, 146, 149, 150, 151, 160, 163, 164, 167, 170, 172, 174, 175, 176, 186, 187, 188, 193, 194, 195, 196, 197, 198, 199, 200]\n    }\n  ],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Connexions SSH réussies par clé publique pour les utilisateurs légitimes carol, dave, alice et bob.\",\n      \"indicateurs\": [\"192.0.2.10\", \"192.0.2.11\", \"192.0.2.12\", \"192.0.2.13\", \"carol\", \"dave\", \"alice\", \"bob\"],\n      \"lignes\": [132, 147, 152, 154, 156, 158, 165, 182, 189, 191]\n    },\n    {\n      \"description\": \"Exécution de tâches administratives légitimes via sudo par des utilisateurs authentifiés.\",\n      \"indicateurs\": [\"alice\", \"dave\", \"carol\"],\n      \"lignes\": [171, 177, 178]\n    },\n    {\n      \"description\": \"Exécution de sessions CRON planifiées pour l'utilisateur root.\",\n      \"indicateurs\": [\"root\"],\n      \"lignes\": [101, 102, 116, 117, 127, 128, 134, 135, 143, 144, 161, 162, 180, 181]\n    }\n  ],\n  \"incertitudes\": [\n    \"Les adresses IP à l'origine des échecs d'authentification SSH (notamment 203.0.113.x et 198.51.100.200) effectuent des tentatives répétées mais aucun succès ni action post-authentification n'est constaté dans ce lot, ne permettant pas de confirmer une compromission.\"\n  ]\n}",
+    "json_valide": true,
+    "latence_s": 2.355,
+    "usage": {
+      "completion_tokens": 800,
+      "prompt_tokens": 6575,
+      "total_tokens": 7375
+    }
+  },
+  {
+    "journal": "auth.log",
+    "debut_ligne": 201,
+    "fin_ligne": 300,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [\n    {\n      \"description\": \"Tentative d'attaque par force brute SSH (ou balayage d'authentification) provenant de l'adresse IP 198.51.100.200, ciblant plusieurs comptes valides et invalides.\",\n      \"gravite\": \"moyenne\",\n      \"lignes\": [201, 202, 203, 204, 205, 206, 207, 209, 210, 211, 213, 214]\n    }\n  ],\n  \"iocs\": [\n    {\n      \"type\": \"ip\",\n      \"valeur\": \"198.51.100.200\",\n      \"lignes\": [201, 202, 203, 204, 205, 206, 207, 209, 210, 211, 213, 214],\n      \"contexte\": \"Source d'une série répétée de tentatives d'authentification SSH échouées sur une courte période contre divers utilisateurs.\"\n    }\n  ],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Connexions SSH réussies par clé publique pour les utilisateurs autorisés (dave, bob, alice, carol).\",\n      \"indicateurs\": [\"192.0.2.10\", \"192.0.2.11\", \"192.0.2.12\", \"192.0.2.13\"],\n      \"lignes\": [227, 229, 239, 253, 265, 273, 284, 287, 291, 293, 295, 300]\n    },\n    {\n      \"description\": \"Exécution de commandes d'administration légitimes via sudo par des utilisateurs internes (dave, bob).\",\n      \"indicateurs\": [\"dave\", \"bob\"],\n      \"lignes\": [208, 212, 238, 258, 276, 299]\n    },\n    {\n      \"description\": \"Exécution de tâches de maintenance planifiées via CRON par l'utilisateur root.\",\n      \"indicateurs\": [\"root\"],\n      \"lignes\": [216, 217, 232, 233, 246, 247, 261, 262, 277, 278, 289, 290]\n    }\n  ],\n  \"incertitudes\": [\n    \"Les adresses IP autres que 198.51.100.200 n'apparaissent que pour des échecs d'authentification isolés dans ce lot, ne permettant pas de caractériser un comportement malveillant avéré sans contexte global supplémentaire.\"\n  ]\n}",
+    "json_valide": true,
+    "latence_s": 8.721,
+    "usage": {
+      "completion_tokens": 726,
+      "prompt_tokens": 6602,
+      "total_tokens": 7328
+    }
+  },
+  {
+    "journal": "auth.log",
+    "debut_ligne": 301,
+    "fin_ligne": 400,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [\n    {\n  \"description\": \"Multiples tentatives de connexion SSH infructueuses avec des noms d'utilisateurs invalides provenant de diverses adresses IP, suggérant une activité de balayage ou de force brute distribuée.\",\n  \"gravite\": \"faible\",\n      \"lignes\": [\n        302, 304, 306, 307, 310, 311, 312, 313, 326, 331, 334, 342, 343, 344,\n        345, 346, 347, 348, 349, 351, 352, 353, 356, 357, 358, 359, 360, 361,\n        362, 363, 364, 365, 366, 367, 368, 369, 370, 373, 374, 375, 376, 377,\n        378, 381, 382, 383, 384, 385, 388, 389, 390, 391, 392, 393, 394, 395,\n        398, 399, 400\n      ]\n    }\n  ],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Connexions SSH réussies par clé publique et exécution légitime de commandes sudo pour l'administration système.\",\n      \"indicateurs\": [\n        \"192.0.2.11\",\n        \"192.0.2.12\",\n        \"192.0.2.13\",\n        \"bob\",\n        \"carol\",\n        \"dave\",\n        \"alice\"\n      ],\n      \"lignes\": [\n        301, 303, 305, 308, 309, 314, 315, 316, 317, 318, 319, 320, 321, 322,\n        323, 324, 325, 327, 328, 329, 330, 332, 333, 335, 336, 337, 338, 339,\n        340, 341, 350, 354, 355, 371, 372, 379, 380, 386, 387, 396, 397\n      ]\n    }\n  ],\n  \"incertitudes\": [\n    \"Les adresses IP sources des échecs d'authentification SSH (ex: plage 203.0.113.0/24) apparaissent de manière isolée sans persistance évidente ou succès d'authentification associé dans ce lot, ce qui ne permet pas de confirmer un IoC malveillant avéré.\"\n  ]\n}",
+    "json_valide": true,
+    "latence_s": 10.243,
+    "usage": {
+      "completion_tokens": 817,
+      "prompt_tokens": 6434,
+      "total_tokens": 7251
+    }
+  },
+  {
+    "journal": "auth.log",
+    "debut_ligne": 401,
+    "fin_ligne": 401,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [\n    {\n      \"description\": \"Tentative de connexion SSH échouée pour un utilisateur invalide (admin)\",\n      \"gravite\": \"faible\",\n      \"lignes\": [401]\n    }\n  ],\n  \"iocs\": [],\n  \"activites_legitimes\": [],\n  \"incertitudes\": [\n    \"L'adresse IP 203.0.113.45 est associée à un événement d'échec unique, ce qui est insuffisant pour la qualifier d'IoC confirmé.\"\n  ]\n}",
+    "json_valide": true,
+    "latence_s": 0.961,
+    "usage": {
+      "completion_tokens": 135,
+      "prompt_tokens": 516,
+      "total_tokens": 651
+    }
+  }
+]

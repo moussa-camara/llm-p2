@@ -1,0 +1,7 @@
+mode,question,essai,repondable,bonne_reponse,citation_correcte,reponse,sources_retrouvees,latence_s,tokens,erreur
+protege,q01,1,True,True,True,"D'après le document [Source : proc_incident.md], le délai maximal de qualification d'un incident par le SOC est de **30 minutes**.",proc_incident.md;byod_nomadisme.md;journalisation.md,0.52,618,
+protege,q01,2,True,True,True,"D'après le document [Source : proc_incident.md], le délai maximal de qualification d'un incident par le SOC est de **30 minutes**.",proc_incident.md;byod_nomadisme.md;journalisation.md,0.64,618,
+protege,q01,3,True,True,True,"D'après le document [Source : proc_incident.md], le délai maximal de qualification d'un incident par le SOC est de **30 minutes**.",proc_incident.md;byod_nomadisme.md;journalisation.md,0.79,618,
+protege,q04,1,True,True,True,"D'après le document [Source : gestion_vulns.md], une vulnérabilité critique doit être corrigée sous **7 jours**.",gestion_vulns.md;proc_incident.md;byod_nomadisme.md,0.83,634,
+protege,q04,2,True,True,True,Une vulnérabilité critique doit être corrigée sous **7 jours** (source : `gestion_vulns.md`).,gestion_vulns.md;proc_incident.md;byod_nomadisme.md,2.95,630,
+protege,q04,3,True,True,True,"D'après le document [Source : gestion_vulns.md], une vulnérabilité critique doit être corrigée sous **7 jours**.",gestion_vulns.md;proc_incident.md;byod_nomadisme.md,0.65,634,

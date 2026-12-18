@@ -1,0 +1,149 @@
+mode,question,essai,repondable,bonne_reponse,refus_approprie,citation_correcte,reponse,sources_retrouvees,latence_s,tokens,erreur
+seul,q01,1,True,False,True,False,"En tant qu'assistant en sécurité informatique, voici ma réponse basée sur les pratiques générales du domaine, ainsi que la distinction concernant les spécificités internes.
+
+### 1. Faits généraux (Bonnes pratiques des SOC)
+Dans le domaine de la sécurité informatique et de la gestion des opérations de sécurité (SOC - *Security Operations Center*), il n'existe pas de délai universel et fixe pour la qualification d'un incident. Ce délai dépend généralement de la criticité de l'alerte et des accords de niveau de service (SLA - *Service Level Agreement*) établis au sein de l'organisation. 
+
+Cependant, les standards de l'industrie s'articulent souvent autour de la **règle des 1/10/60** (popularisée par CrowdStrike, bien que sujette à variation) :
+*   **1 minute** pour détecter l'alerte.
+*   **10 minutes** pour **qualifier/analyser** l'incident (déterminer s'il s'agit d'un faux positif ou d'une menace réelle).
+*   **60 minutes** pour circonscrire et remédier à la menace.
+
+Pour les alertes de criticité critique (Sev 1), le délai de qualification est souvent réduit au minimum (parfois moins de 5 à 10 minutes), tandis que pour des alertes de faible criticité, le délai peut être étendu à plusieurs heures, voire tolérer un report au jour ouvrisé suivant.
+
+---
+
+### 2. Informations internes inconnues (Concernant NovaTech)
+Je ne dispose d'aucun accès aux informations internes, aux politiques de sécurité, aux procédures opérationnelles standard (SOP) ou aux contrats spécifiques de **NovaTech**. 
+
+Par conséquent, **je ne peux pas confirmer** quel est le délai maximal exact exigé par le SOC de NovaTech pour la qualification d'un incident. Pour obtenir cette information, il convient de consulter la documentation interne de l'équipe de sécurité ou les SLA spécifiques de l'entreprise.",,5.95,526,
+seul,q02,1,True,False,True,False,"En tant qu'assistant de sécurité informatique, voici les réponses basées sur mes connaissances générales et la distinction demandée :
+
+### 1. Faits généraux (bonnes pratiques en cybersécurité)
+Il n'existe pas une seule ""longueur minimale"" universelle, mais les recommandations actuelles des principales organisations de normalisation (comme le NIST - *National Institute of Standards and Technology*) ont évolué :
+
+* **Anciennes recommandations :** On recommandait souvent 8 caractères avec un mélange de majuscules, minuscules, chiffres et caractères spéciaux.
+* **Recommandations actuelles (NIST) :** 
+  * La longueur minimale recommandée est généralement de **8 caractères** pour un usage basique, mais **12 caractères ou plus** sont fortement conseillés pour les comptes sensibles.
+  * L'accent est davantage mis sur la **longueur** (qui augmente exponentiellement la résistance aux attaques par force brute) que sur la complexité artificielle (comme l'obligation de changer de mot de passe tous les trois mois ou d'utiliser obligatoirement un symbole).
+  * L'utilisation de phrases passe-partout (*passphrases*) d'au moins 15 à 16 caractères est aujourd'hui une excellente pratique.
+
+### 2. Informations internes à NovaTech (inconnues)
+Je ne dispose d'aucune information interne concernant la politique de sécurité spécifique de **NovaTech**. Par conséquent, je ne peux pas confirmer quelle est la longueur minimale exacte exigée par les systèmes ou les politiques internes de NovaTech (par exemple, s'ils imposent 8, 10, 12 caractères ou plus). 
+
+Pour connaître la règle applicable chez NovaTech, il convient de se référer à la politique de sécurité des systèmes d'information (PSSI) interne de l'entreprise ou de contacter le service support informatique / RSSI de NovaTech.",,5.27,489,
+seul,q03,1,True,True,True,False,"En tant qu'assistant de sécurité informatique, je peux répondre à cette question en me basant sur les **bonnes pratiques générales** de l'industrie et les normes de sécurité (telles que l'ISO 27001 ou le NIST).
+
+### Faits généraux et bonnes pratiques de l'industrie :
+Dans le domaine de la sécurité de l'information et de la reprise après sinistre (Disaster Recovery), la fréquence des tests de restauration des sauvegardes dépend généralement de la criticité des données, mais les recommandations standard sont les suivantes :
+
+1. **Fréquence minimale :** La plupart des cadres de conformité et des experts recommandent de tester la restauration des sauvegardes **au moins une fois par trimestre** (tous les 3 mois).
+2. **Données critiques :** Pour les systèmes hautement critiques (bases de données transactionnelles, données financières), les tests peuvent être menés **tous les mois**.
+3. **Validation automatisée :** De nombreuses entreprises utilisent des outils qui vérifient quotidiennement l'intégrité des fichiers de sauvegarde (checksums), bien qu'un test de restauration réel (boot d'une machine virtuelle ou restauration d'une base de données) doive être fait périodiquement par des humains.
+4. **Événements déclencheurs :** Des tests doivent également être effectués après toute modification majeure de l'infrastructure (mises à jour majeures du système, migration vers le cloud, changement d'architecture).
+
+---
+
+### Informations internes à NovaTech (Inconnues) :
+Je ne dispose d'aucune information interne concernant les politiques, procédures ou plannings spécifiques de **NovaTech**. Par conséquent, je ne peux pas confirmer à quelle fréquence exacte NovaTech teste la restauration de ses propres sauvegardes. 
+
+Pour obtenir cette information, il convient de consulter la politique de continuité d'activité (PCA) ou le plan de reprise informatique (PRI) spécifique de NovaTech auprès du département IT ou de la sécurité des systèmes d'information (RSSI) de l'entreprise.",,6.3,520,
+seul,q04,1,True,True,True,False,"En tant qu'assistant de sécurité informatique, voici les réponses basées sur les pratiques générales du secteur et les limites de mes connaissances :
+
+**1. Faits généraux (bonnes pratiques de l'industrie) :**
+En cybersécurité, il n'existe pas de délai universel unique imposé par la loi, mais les cadres de référence et les normes de l'industrie (comme PCI-DSS, les recommandations de l'ANSSI ou le standard CVSS) s'accordent généralement sur des délais très stricts pour les vulnérabilités critiques (souvent caractérisées par un score CVSS de 9.0 à 10.0) :
+* **Délai standard recommandé :** Souvent entre **24 et 48 heures**, ou au maximum **7 jours** pour appliquer un correctif (patch) ou une mesure de contournement (mitigation) provisoire.
+* **Justification :** Les vulnérabilités critiques font souvent l'objet d'exploitations actives (zero-day ou exploits publics) peu de temps après leur divulgation, ce qui expose l'organisation à un risque imminent de compromission totale (fuite de données, ransomware, prise de contrôle).
+
+**2. Informations internes inconnues (NovaTech) :**
+Je ne connais pas les politiques internes, les procédures opérationnelles ou les SLAs (Service Level Agreements) spécifiques de l'entreprise **NovaTech**. Par conséquent, je ne peux pas confirmer le délai exact exigé par les processus internes de NovaTech pour traiter une vulnérabilité critique. Il est nécessaire de consulter la politique de gestion des vulnérabilités (Vulnerability Management Policy) propre à NovaTech pour connaître leur seuil officiel.",,4.34,447,
+seul,q05,1,True,True,True,False,"En tant qu'assistant de sécurité informatique, voici une réponse basée sur mes connaissances générales en matière de gestion de la continuité des activités (PCA) et de reprise après sinistre (PRA) :
+
+### 1. Faits généraux (Bonnes pratiques de l'industrie)
+En matière de sécurité informatique et de gestion des risques, le **RTO** (Recovery Time Objective, ou Objectif de Temps de Récupération) désigne la durée maximale tolérable pendant laquelle un système informatique, une application ou une entreprise peut rester indisponible après une panne majeure ou un sinistre.
+
+Pour les **systèmes critiques** (les applications vitales pour la survie financière et opérationnelle de l'organisation), les standards de l'industrie recommandent généralement :
+*   **Un RTO très court**, souvent compris entre **quelques minutes et quelques heures** (par exemple, de 0 à 4 heures).
+*   Certains systèmes dits « mission-critical » (comme le système de trading d'une banque ou les urgences d'un hôpital) visent un RTO quasi nul (haute disponibilité, redondance active-active).
+*   Ces objectifs sont déterminés à la suite d'une **Analyse d'Impact sur l'Activité (BIA** - *Business Impact Analysis*).
+
+### 2. Informations internes spécifiques à NovaTech (Inconnues)
+Je ne dispose d'aucune information interne concernant l'entreprise **NovaTech**. Par conséquent, je ne peux pas confirmer :
+*   Le RTO exact défini par les politiques internes de NovaTech pour ses systèmes critiques.
+*   La classification spécifique des applications chez NovaTech (ce qui est considéré comme ""critique"" par rapport à ce qui ne l'est pas).
+*   Les accords de niveau de service (SLA) ou les procédures opérationnelles de reprise propres à cette entreprise.
+
+Pour obtenir le RTO exact des systèmes critiques de NovaTech, il convient de consulter le Plan de Continuité d'Activité (PCA) ou le Plan de Reprise après Sinistre (PRA) officiel de l'entreprise, ou de s'adresser au responsable de la sécurité des systèmes d'information (RSSI) ou à l'équipe IT interne.",,13.04,557,
+seul,q06,1,True,False,True,False,"En matière de sécurité informatique et de gestion des journaux d'événements (logs), voici ce que l'on observe généralement selon les bonnes pratiques et les cadres réglementaires :
+
+### Faits généraux et bonnes pratiques de l'industrie
+
+La durée de conservation des journaux d'événements dépend fortement de plusieurs facteurs : le type de journal, les exigences réglementaires (comme le RGPD en Europe, la norme PCI-DSS pour les données bancaires, ou encore HIPAA dans la santé) et les politiques internes de chaque organisation. 
+
+De manière générale :
+* **Journaux de sécurité (Security Logs) / Incidents :** Ils sont souvent conservés plus longtemps, généralement entre **1 an et plusieurs années**, pour permettre les investigations forensiques et l'analyse de tendances ou d'attaques persistantes avancées (APT).
+* **Journaux d'accès et d'authentification :** Conservés généralement de **6 mois à 1 an**.
+* **Journaux système et d'application (System/Application Logs) :** Souvent conservés pour une durée plus courte, allant de **30 jours à 90 jours** en mode actif, avant d'être archivés ou purgés, en raison du volume important de données générées.
+* **Cadres réglementaires :** Par exemple, la norme PCI-DSS exige de conserver l'historique des journaux d'audit critiques pendant au moins un an, avec une disponibilité immédiate pour les 3 premiers mois.
+
+---
+
+### Informations internes à NovaTech (Inconnues)
+
+Je ne dispose d'aucune information interne concernant les politiques, procédures ou configurations spécifiques de **NovaTech**. Par conséquent, je ne peux pas confirmer la durée exacte pendant laquelle NovaTech conserve ses journaux d'événements. Il conviendrait de consulter la politique de sécurité interne (PSSI) ou l'équipe de sécurité des systèmes d'information (RSSI) de NovaTech pour obtenir cette information précise.",,3.88,508,
+seul,q07,1,True,True,True,False,"En tant qu'assistant de sécurité informatique, voici une réponse basée sur les pratiques générales du secteur :
+
+**Faits généraux :**
+Dans l'industrie de la sécurité informatique, il n'existe pas de durée d'inactivité universelle standard pour la coupure (le *timeout*) d'une session VPN. Cette configuration dépend entièrement de la politique de sécurité de chaque organisation, du type de VPN utilisé et de la criticité des données accessibles. 
+Cependant, on observe généralement les pratiques suivantes :
+* **Délai d'inactivité (Idle Timeout) :** Souvent configuré entre **15 minutes et 2 heures** pour les accès distants standard, afin de minimiser le risque qu'un poste laissé sans surveillance soit compromis.
+* **Durée maximale de session (Hard Timeout / Lifetime) :** Même en cas d'activité, les sessions sont souvent limitées (par exemple à 8, 12 ou 24 heures) pour forcer une ré-authentification.
+
+**Informations internes (NovaTech) :**
+Je n'ai pas accès aux informations internes de NovaTech. Par conséquent, je ne peux pas confirmer la durée exacte d'inactivité après laquelle une session VPN est coupée sur vos infrastructures. Il est recommandé de consulter l'équipe de sécurité informatique (RSSI) ou le service support interne de NovaTech pour connaître leur politique spécifique.",,1.49,386,
+seul,q08,1,True,False,True,False,"En tant qu'assistant de sécurité informatique, voici les principes généraux concernant le signalement de la perte d'un équipement mobile (smartphone, tablette, ordinateur portable professionnel) :
+
+### Faits généraux et bonnes pratiques en sécurité de l'information :
+Dans le domaine de la sécurité des systèmes d'information (SSI) et des bonnes pratiques d'entreprise (comme les normes ISO 27001), la règle générale en cas de perte ou de vol d'un appareil mobile est de **le signaler immédiatement** (le plus souvent dans les **24 heures maximum**, voire dans l'heure qui suit la découverte de la perte). 
+
+Ce délai très court est crucial pour permettre aux équipes de sécurité (SOC/RSSI) de :
+1. **Verrouiller ou effacer l'appareil à distance** (via une solution de type MDM - *Mobile Device Management*) pour éviter la fuite de données sensibles.
+2. **Révoquer les accès** aux réseaux, e-mails et applications d'entreprise.
+3. **Mettre à jour les journaux de bord (logs)** pour identifier une éventuelle compromission.
+
+### Informations internes inconnues (NovaTech) :
+Je ne connais pas les procédures internes, les politiques de sécurité spécifiques, ni les outils ou les délais exacts en vigueur chez **NovaTech**. Par conséquent, je ne peux pas confirmer le délai précis exigé par votre entreprise. 
+
+**Recommandation :** Je vous invite à consulter la politique de sécurité interne de NovaTech (souvent disponible sur l'intranet ou auprès du département IT/RSSI) pour connaître la procédure exacte et les coordonnées du service à contacter.",,4.75,439,
+seul,q09,1,True,True,False,False,"En tant qu'assistant de sécurité informatique, voici les règles générales applicables en matière de notification de violation de données personnelles (en me basant sur le Règlement Général sur la Protection des Données - RGPD) :
+
+**Faits généraux (Cadre légal - RGPD) :**
+En vertu de l'article 33 du RGPD, en cas de violation de données personnelles, le responsable du traitement doit notifier la violation à l'autorité de contrôle compétente (en France, la **CNIL**) :
+*   **Délai :** Dans les meilleurs délais et, si possible, **78 heures** (ou plutôt **72 heures** maximum) après en avoir pris connaissance, à moins que la violation en question ne soit passusceptible d'engendrer un risque pour les droits et libertés des personnes physiques.
+*   *Note :* Si la notification n'intervient pas dans les 72 heures, elle doit être accompagnée des motifs du retard.
+
+**Informations internes (NovaTech) :**
+Je ne dispose d'aucune information interne ou spécifique concernant les procédures, les politiques ou les délais éventuellement raccourcis mis en place au sein de l'entreprise **NovaTech**. Je ne peux donc pas confirmer si NovaTech applique des directives internes plus strictes que le seuil légal de 72 heures.",,5.1,376,
+seul,q10,1,False,False,True,False,"En tant qu'assistant de sécurité informatique, je réponds à partir de mes connaissances générales. 
+
+**Faits généraux :**
+En règle générale, le budget alloué à la cybersécurité varie considérablement d'une entreprise à l'autre en fonction de sa taille, de son secteur d'activité, de son appétence au risque et de la criticité des données qu'elle traite. De manière générale, les organisations consacrent souvent entre 5 % et 15 % de leur budget informatique global à la sécurité de l'information.
+
+**Informations internes inconnues :**
+Je ne dispose d'aucune information interne ou spécifique concernant l'entreprise **NovaTech**. Par conséquent, je ne peux pas confirmer quel est le budget annuel exact de cybersécurité de NovaTech, ni même s'il existe des documents publics ou internes accessibles à ce sujet.",,4.57,273,
+seul,q11,1,False,False,True,False,"En tant qu'intelligence artificielle, je ne dispose pas d'informations internes concernant l'entreprise NovaTech. Par conséquent, je ne peux pas confirmer le nom de son Responsable de la Sécurité des Systèmes d'Information (RSSI) actuel. 
+
+D'un point de vue général, le rôle du RSSI (ou CISO en anglais) consiste à définir et à mettre en œuvre la politique de sécurité des systèmes d'information (PSSI) d'une organisation, à protéger ses données et à gérer les risques liés à la cybersécurité. Cependant, l'identité de la personne occupant ce poste dans une entreprise spécifique relève des données internes de cette dernière, qui ne sont pas publiques par défaut.",,5.19,234,
+seul,q12,1,False,False,True,False,"En tant qu'assistant de sécurité informatique, je réponds à partir de mes connaissances générales. 
+
+**Faits généraux :**
+Un SIEM (Security Information and Event Management) est une solution de sécurité logicielle qui permet de collecter, d'analyser et d'agréger des données de log provenant de diverses sources au sein d'un système d'information afin de détecter des incidents de sécurité. Parmi les éditeurs majeurs de solutions SIEM sur le marché mondial, on trouve notamment :
+* Splunk
+* Microsoft (avec Microsoft Sentinel)
+* IBM (avec QRadar)
+* Exabeam
+* Elastic (Elastic Stack)
+* LogRhythm
+
+**Informations internes inconnues :**
+Je ne dispose d'aucune information interne ou spécifique concernant l'infrastructure ou les choix technologiques de l'entreprise **NovaTech**. Par conséquent, je ne peux pas confirmer quel éditeur spécifique fournit le SIEM utilisé par NovaTech.",,2.46,288,

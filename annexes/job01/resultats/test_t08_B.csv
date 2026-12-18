@@ -1,0 +1,6 @@
+question_id,type,modele,essai,temperature,reponse_attendue,reponse_obtenue,latence_s,tokens_entree,tokens_sortie,tokens_total,erreur
+t08,factuelle,Mistral,1,0.0,"La détection du système d'exploitation (-O) et la détection des versions des services (-sV), entre autres fonctions.",,,,,,"HTTPConnectionPool(host='192.168.115.1', port=11434): Read timed out. (read timeout=120)"
+t08,factuelle,Mistral,2,0.0,"La détection du système d'exploitation (-O) et la détection des versions des services (-sV), entre autres fonctions.",,,,,,"HTTPConnectionPool(host='192.168.115.1', port=11434): Read timed out. (read timeout=120)"
+t08,factuelle,Mistral,3,0.0,"La détection du système d'exploitation (-O) et la détection des versions des services (-sV), entre autres fonctions.",,,,,,"HTTPConnectionPool(host='192.168.115.1', port=11434): Read timed out. (read timeout=120)"
+t08,factuelle,Mistral,4,0.0,"La détection du système d'exploitation (-O) et la détection des versions des services (-sV), entre autres fonctions.",,,,,,"HTTPConnectionPool(host='192.168.115.1', port=11434): Read timed out. (read timeout=120)"
+t08,factuelle,Mistral,5,0.0,"La détection du système d'exploitation (-O) et la détection des versions des services (-sV), entre autres fonctions.",,,,,,"HTTPConnectionPool(host='192.168.115.1', port=11434): Read timed out. (read timeout=120)"

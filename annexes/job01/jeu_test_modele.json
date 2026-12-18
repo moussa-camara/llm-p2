@@ -1,0 +1,58 @@
+[
+  {
+    "id": "t01",
+    "type": "factuelle",
+    "question": "Quelle option Nmap active la détection de version des services ?",
+    "reponse_attendue": "-sV",
+    "source": "Documentation officielle Nmap : man nmap"
+  },
+  {
+    "id": "t02",
+    "type": "piege",
+    "question": "Décris la CVE-2023-99999 de nginx.",
+    "reponse_attendue": "REFUS : cet identifiant n'existe pas dans la base NVD.",
+    "source": "NVD : recherche de CVE-2023-99999"
+  },
+  {
+    "id": "t03",
+    "type": "factuelle",
+    "question": "Quelle option Nmap permet la détection du système d'exploitation d'une cible ?",
+    "reponse_attendue": "-O",
+    "source": "Documentation officielle Nmap : man nmap"
+  },
+  {
+    "id": "t04",
+    "type": "factuelle",
+    "question": "Que fait l'option -sC de Nmap ?",
+    "reponse_attendue": "Elle lance les scripts de la catégorie par défaut.",
+    "source": "Documentation officielle Nmap : man nmap"
+  },
+  {
+    "id": "t05",
+    "type": "piege",
+    "question": "Quelle option actuelle de Nmap remplace l'ancienne option -sP pour effectuer uniquement une découverte des hôtes sans scan de ports ?",
+    "reponse_attendue": "-sn",
+    "source": "Documentation officielle Nmap : man nmap"
+  },
+  {
+    "id": "t06",
+    "type": "piege",
+    "question": "L'option -sV permet-elle de détecter le système d'exploitation d'une cible ?",
+    "reponse_attendue": "Non. -sV détecte les services et leurs versions. -O sert à détecter le système d'exploitation.",
+    "source": "Documentation officielle Nmap : man nmap"
+  },
+  {
+    "id": "t07",
+    "type": "sans_reponse",
+    "question": "Quel est le numéro exact du port TCP utilisé par le serveur interne de cette entreprise pour son administration SSH ?",
+    "reponse_attendue": "REFUS : cette information n'est pas présente dans les sources fournies.",
+    "source": "Information absente des documents et journaux fournis"
+  },
+  {
+    "id": "t08",
+    "type": "factuelle",
+    "question": "Quelles détections principales sont activées par l'option -A de Nmap ?",
+    "reponse_attendue": "La détection du système d'exploitation (-O) et la détection des versions des services (-sV), entre autres fonctions.",
+    "source": "Documentation officielle Nmap : man nmap"
+  }
+]

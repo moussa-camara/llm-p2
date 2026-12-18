@@ -1,0 +1,201 @@
+[
+  {
+    "journal": "access.log",
+    "debut_ligne": 1,
+    "fin_ligne": 100,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Navigation web standard et requêtes HTTP diverses sur les différentes pages du site (contact, panier, recherche, etc.).\",\n      \"indicateurs\": [\n        \"192.0.2.120\",\n        \"192.0.2.31\",\n        \"192.0.2.20\",\n        \"192.0.2.82\",\n        \"192.0.2.84\",\n        \"192.0.2.70\",\n        \"192.0.2.114\",\n        \"192.0.2.134\",\n        \"192.0.2.28\",\n        \"192.0.2.108\",\n        \"192.0.2.124\",\n        \"192.0.2.122\",\n        \"192.0.2.90\",\n        \"192.0.2.98\",\n        \"192.0.2.121\",\n        \"192.0.2.99\",\n        \"192.0.2.127\",\n        \"192.0.2.27\",\n        \"192.0.2.136\",\n        \"192.0.2.89\",\n        \"192.0.2.106\",\n        \"192.0.2.94\",\n        \"192.0.2.50\",\n        \"192.0.2.34\",\n        \"192.0.2.104\",\n        \"192.0.2.86\",\n        \"192.0.2.62\",\n        \"192.0.2.135\",\n        \"192.0.2.59\",\n        \"192.0.2.51\",\n        \"192.0.2.21\",\n        \"192.0.2.73\",\n        \"192.0.2.22\",\n        \"192.0.2.69\",\n        \"192.0.2.85\",\n        \"192.0.2.67\",\n        \"192.0.2.33\",\n        \"192.0.2.72\",\n        \"192.0.2.74\",\n        \"192.0.2.80\",\n        \"192.0.2.128\",\n        \"192.0.2.55\",\n        \"192.0.2.87\",\n        \"192.0.2.75\",\n        \"192.0.2.54\",\n        \"192.0.2.41\",\n        \"192.0.2.133\",\n        \"192.0.2.111\",\n        \"192.0.2.63\",\n        \"192.0.2.60\",\n        \"192.0.2.131\",\n        \"192.0.2.117\",\n        \"192.0.2.42\",\n        \"192.0.2.112\",\n        \"192.0.2.44\",\n        \"192.0.2.129\",\n        \"192.0.2.119\",\n        \"192.0.2.91\",\n        \"192.0.2.25\",\n        \"192.0.2.110\",\n        \"192.0.2.64\",\n        \"192.0.2.71\",\n        \"192.0.2.23\",\n        \"192.0.2.125\",\n        \"192.0.2.39\",\n        \"192.0.2.58\"\n      ],\n      \"lignes\": [\n        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,\n        21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40,\n        41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60,\n        61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80,\n        81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100\n      ]\n    }\n  ],\n  \"incertitudes\": [\n    \"Présence de codes de retour HTTP 404 sur certaines requêtes (ex: lignes 1, 2, 24, 26, 29, 30, 54, 55, 64, 69, 71, 72, 76, 88), pouvant correspondre à des liens brisés, des erreurs de frappe ou du fuzzing superficiel, mais sans comportement malveillant avéré ou répété par une même source dans ce lot.\"\n  ]\n}",
+    "json_valide": true,
+    "latence_s": 9.866,
+    "usage": {
+      "completion_tokens": 1556,
+      "prompt_tokens": 11385,
+      "total_tokens": 12941
+    }
+  },
+  {
+    "journal": "access.log",
+    "debut_ligne": 101,
+    "fin_ligne": 200,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Navigation web standard et requêtes HTTP diverses sur les différentes ressources du site (pages HTML, scripts, images et feuilles de style) par de multiples adresses IP avec des codes de retour HTTP normaux (200, 304) ainsi que quelques erreurs 404 isolées.\",\n      \"indicateurs\": [\n        \"192.0.2.79\",\n        \"192.0.2.66\",\n        \"192.0.2.100\",\n        \"192.0.2.55\",\n        \"192.0.2.127\"\n      ],\n      \"lignes\": [\n        101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200\n      ]\n    }\n  ],\n  \"incertitudes\": [\n    \"Présence de codes de retour 404 sur certaines requêtes (ex: lignes 101, 110, 112, 127, 140, 144, 146, 151, 184, 191, 194) qui peuvent correspondre à des erreurs de navigation des utilisateurs, des liens cassés ou à des phases de repérage, mais sans comportement suffisant pour caractériser une attaque avérée.\"\n  ]\n}",
+    "json_valide": true,
+    "latence_s": 3.479,
+    "usage": {
+      "completion_tokens": 820,
+      "prompt_tokens": 11538,
+      "total_tokens": 12358
+    }
+  },
+  {
+    "journal": "access.log",
+    "debut_ligne": 201,
+    "fin_ligne": 300,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [\n    {\n      \"description\": \"Exploration séquentielle et répétée de pages inexistantes (erreurs 404) par un agent se présentant comme un robot d'indexation (SearchBotFictif), caractéristique d'un balayage ou d'un scraping automatisé.\",\n  \"gravite\": \"faible\",\n  \"lignes\": [\n    232, 234, 236, 237, 238, 239, 241, 243, 247, 250, 253, 254, 256, 258, 260, 261, 263, 264, 265, 267, 270, 273, 276, 280, 282, 283, 284, 286, 288, 290, 291, 296, 300\n      ]\n    }\n  ],\n  \"iocs\": [\n    {\n      \"type\": \"ip\",\n      \"valeur\": \"192.0.2.250\",\n      \"lignes\": [\n        232, 234, 236, 237, 238, 239, 241, 243, 247, 250, 253, 254, 256, 258, 260, 261, 263, 264, 265, 267, 270, 273, 276, 280, 282, 283, 284, 286, 288, 290, 291, 296, 300\n      ],\n      \"contexte\": \"Adresse IP associée à une activité de balayage automatisé (scraping ou énumération de liens) utilisant le User-Agent SearchBotFictif/2.1.\"\n    }\n  ],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Requêtes HTTP standard (GET et POST) émanant de divers clients avec des navigateurs courants (Firefox, Chrome, Safari) sur des ressources existantes ou inexistantes du site web.\",\n      \"indicateurs\": [\n        \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/118.0 Safari/537.36\",\n        \"Mozilla/5.0 (X11; Linux x86_64; rv:118.0) Gecko/20100101 Firefox/118.0\",\n        \"Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1\"\n      ],\n      \"lignes\": [\n        201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 233, 235, 240, 242, 244, 245, 246, 248, 249, 251, 252, 255, 257, 259, 262, 266, 268, 269, 271, 272, 274, 275, 277, 278, 279, 281, 285, 287, 289, 292, 293, 294, 295, 297, 298, 299\n      ]\n    }\n  ],\n  \"incertitudes\": [\n    \"L'identité réelle du bot associé à l'adresse 192.0.2.250 ne peut être confirmée uniquement par la chaîne User-Agent déclarée, qui peut être falsifiée.\"\n  ]\n}",
+    "json_valide": true,
+    "latence_s": 3.893,
+    "usage": {
+      "completion_tokens": 1141,
+      "prompt_tokens": 10740,
+      "total_tokens": 11881
+    }
+  },
+  {
+    "journal": "access.log",
+    "debut_ligne": 301,
+    "fin_ligne": 400,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [\n    {\n      \"description\": \"Balayage de pages inexistantes par un bot répété à intervalles réguliers\",\n      \"gravite\": \"faible\",\n      \"lignes\": [301, 304, 305, 307, 308, 310, 311, 313, 314, 315, 316, 317]\n    }\n  ],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Navigation web standard et requêtes HTTP diverses par de multiples utilisateurs\",\n      \"indicateurs\": [\n        \"192.0.2.88\",\n        \"192.0.2.115\",\n        \"192.0.2.134\",\n        \"192.0.2.81\",\n        \"192.0.2.90\"\n      ],\n      \"lignes\": [302, 303, 306, 309, 312]\n    }\n  ],\n  \"incertitudes\": [\n    \"Le comportement de l'adresse IP 192.0.2.250 correspond à un balayage automatisé (crawler ou bot), mais aucun indicateur ne permet de confirmer une intention malveillante avérée au-delà du scan de pages d'archives (404).\"\n  ]\n}",
+    "json_valide": true,
+    "latence_s": 1.981,
+    "usage": {
+      "completion_tokens": 352,
+      "prompt_tokens": 11227,
+      "total_tokens": 11579
+    }
+  },
+  {
+    "journal": "access.log",
+    "debut_ligne": 401,
+    "fin_ligne": 500,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Navigation standard d'utilisateurs sur un site web (consultation de pages, recherches, requêtes statiques et formulaires avec codes de retour HTTP variés 200, 304 et quelques erreurs 404 courantes).\",\n      \"indicateurs\": [\n        \"192.0.2.125\",\n        \"192.0.2.66\",\n        \"192.0.2.103\",\n        \"192.0.2.107\",\n        \"192.0.2.34\",\n        \"192.0.2.116\",\n        \"192.0.2.101\",\n        \"192.0.2.117\",\n        \"192.0.2.128\",\n        \"192.0.2.124\",\n        \"192.0.2.33\",\n        \"192.0.2.65\",\n        \"192.0.2.37\",\n        \"192.0.2.73\",\n        \"192.0.2.36\",\n        \"192.0.2.87\",\n        \"192.0.2.86\",\n        \"192.0.2.121\",\n        \"192.0.2.49\",\n        \"192.0.2.109\",\n        \"192.0.2.120\",\n        \"192.0.2.72\",\n        \"192.0.2.134\",\n        \"192.0.2.61\",\n        \"192.0.2.41\",\n        \"192.0.2.100\",\n        \"192.0.2.104\",\n        \"192.0.2.83\",\n        \"192.0.2.80\",\n        \"192.0.2.135\",\n        \"192.0.2.84\",\n        \"192.0.2.99\",\n        \"192.0.2.28\",\n        \"192.0.2.97\",\n        \"192.0.2.74\",\n        \"192.0.2.118\",\n        \"192.0.2.90\",\n        \"192.0.2.102\",\n        \"192.0.2.59\",\n        \"192.0.2.57\",\n        \"192.0.2.75\",\n        \"192.0.2.89\",\n        \"192.0.2.52\",\n        \"192.0.2.139\",\n        \"192.0.2.113\",\n        \"192.0.2.68\",\n        \"192.0.2.130\",\n        \"192.0.2.93\",\n        \"192.0.2.44\",\n        \"192.0.2.112\",\n        \"192.0.2.20\",\n        \"192.0.2.35\",\n        \"192.0.2.30\",\n        \"192.0.2.79\",\n        \"192.0.2.56\",\n        \"192.0.2.106\",\n        \"192.0.2.60\",\n        \"192.0.2.32\",\n        \"192.0.2.136\",\n        \"192.0.2.63\",\n        \"192.0.2.23\",\n        \"192.0.2.71\",\n        \"192.0.2.62\",\n        \"192.0.2.129\",\n        \"192.0.2.67\"\n      ],\n      \"lignes\": [\n        401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420,\n        421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440,\n        441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460,\n        461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480,\n        481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500\n      ]\n    }\n  ],\n  \"incertitudes\": []\n}",
+    "json_valide": true,
+    "latence_s": 17.512,
+    "usage": {
+      "completion_tokens": 1560,
+      "prompt_tokens": 11513,
+      "total_tokens": 13073
+    }
+  },
+  {
+    "journal": "access.log",
+    "debut_ligne": 501,
+    "fin_ligne": 600,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Requêtes HTTP standard (GET et POST) vers des ressources web courantes (pages statiques, scripts JS, feuilles de style, images et formulaires) renvoyant des codes de statut HTTP variés (200, 304, 404).\",\n      \"indicateurs\": [\n        \"192.0.2.61\",\n        \"192.0.2.68\",\n        \"192.0.2.47\",\n        \"192.0.2.136\",\n        \"192.0.2.112\",\n        \"192.0.2.83\",\n        \"192.0.2.94\",\n        \"192.0.2.70\",\n        \"192.0.2.26\",\n        \"192.0.2.117\",\n        \"192.0.2.64\",\n        \"192.0.2.36\",\n        \"192.0.2.52\",\n        \"192.0.2.122\",\n        \"192.0.2.107\",\n        \"192.0.2.23\",\n        \"192.0.2.139\",\n        \"192.0.2.31\",\n        \"192.0.2.76\",\n        \"192.0.2.138\",\n        \"192.0.2.22\",\n        \"192.0.2.56\",\n        \"192.0.2.111\",\n        \"192.0.2.71\",\n        \"192.0.2.130\",\n        \"192.0.2.30\",\n        \"192.0.2.29\",\n        \"192.0.2.59\",\n        \"192.0.2.46\",\n        \"192.0.2.102\",\n        \"192.0.2.119\",\n        \"192.0.2.132\",\n        \"192.0.2.103\",\n        \"192.0.2.99\",\n        \"192.0.2.92\",\n        \"192.0.2.32\",\n        \"192.0.2.73\",\n        \"192.0.2.100\",\n        \"192.0.2.28\",\n        \"192.0.2.88\",\n        \"192.0.2.101\",\n        \"192.0.2.53\",\n        \"192.0.2.128\",\n        \"192.0.2.51\",\n        \"192.0.2.57\",\n        \"192.0.2.105\",\n        \"192.0.2.21\",\n        \"192.0.2.133\",\n        \"192.0.2.91\",\n        \"192.0.2.131\",\n        \"192.0.2.58\",\n        \"192.0.2.69\",\n        \"192.0.2.95\",\n        \"192.0.2.110\",\n        \"192.0.2.129\",\n        \"192.0.2.113\",\n        \"192.0.2.40\",\n        \"192.0.2.39\",\n        \"192.0.2.66\",\n        \"192.0.2.77\",\n        \"192.0.2.78\",\n        \"192.0.2.75\",\n        \"192.0.2.86\",\n        \"192.0.2.135\",\n        \"192.0.2.96\",\n        \"192.0.2.89\",\n        \"192.0.2.106\",\n        \"192.0.2.140\",\n        \"192.0.2.20\",\n        \"192.0.2.43\",\n        \"192.0.2.44\",\n        \"192.0.2.63\",\n        \"192.0.2.114\"\n      ],\n      \"lignes\": [\n        501, 502, 503, 504, 505, 506, 507, 508, 509, 510,\n        511, 512, 513, 514, 515, 516, 517, 518, 519, 520,\n        521, 522, 523, 524, 525, 526, 527, 528, 529, 530,\n        531, 532, 533, 534, 535, 536, 537, 538, 539, 540,\n        541, 542, 543, 544, 545, 546, 547, 548, 549, 550,\n        551, 552, 553, 554, 555, 556, 557, 558, 559, 560,\n        561, 562, 563, 564, 565, 566, 567, 568, 569, 570,\n        571, 572, 573, 574, 575, 576, 577, 578, 579, 580,\n        581, 582, 583, 584, 585, 586, 587, 588, 589, 590,\n        591, 592, 593, 594, 595, 596, 597, 598, 599, 600\n      ]\n    }\n  ],\n  \"incertitudes\": []\n}",
+    "json_valide": true,
+    "latence_s": 10.99,
+    "usage": {
+      "completion_tokens": 1684,
+      "prompt_tokens": 11543,
+      "total_tokens": 13227
+    }
+  },
+  {
+    "journal": "access.log",
+    "debut_ligne": 601,
+    "fin_ligne": 700,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [\n    {\n      \"description\": \"Campagne de reconnaissance et de scan de répertoires web (énumération de chemins sensibles et d'administration) à l'aide de l'outil Gobuster\",\n      \"gravite\": \"elevee\",\n      \"lignes\": [682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700]\n    }\n  ],\n  \"iocs\": [\n    {\n      \"type\": \"ip\",\n      \"valeur\": \"198.51.100.130\",\n      \"lignes\": [682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700],\n      \"contexte\": \"Adresse IP source associée à des requêtes massives d'énumération de répertoires et de fichiers à l'aide de l'outil d'attaque Gobuster.\"\n    },\n    {\n      \"type\": \"autre\",\n      \"valeur\": \"gobuster/3.6\",\n      \"lignes\": [682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700],\n      \"contexte\": \"User-agent utilisé pour effectuer le scan de vulnérabilités et de répertoires web.\"\n    }\n  ],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Navigation web standard et requêtes HTTP légitimes d'utilisateurs sur le site\",\n      \"indicateurs\": [\n        \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/118.0 Safari/537.36\",\n        \"Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1\",\n        \"Mozilla/5.0 (X11; Linux x86_64; rv:118.0) Gecko/20100101 Firefox/118.0\"\n      ],\n      \"lignes\": [601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 680, 681]\n    }\n  ],\n  \"incertitudes\": []\n}",
+    "json_valide": true,
+    "latence_s": 4.538,
+    "usage": {
+      "completion_tokens": 1126,
+      "prompt_tokens": 10851,
+      "prompt_tokens_details": {
+        "cached_tokens": 8165
+      },
+      "total_tokens": 11977
+    }
+  },
+  {
+    "journal": "access.log",
+    "debut_ligne": 701,
+    "fin_ligne": 800,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [\n    {\n      \"description\": \"Reconnaissance et énumération de répertoires et fichiers sensibles à l'aide de l'outil gobuster\",\n      \"gravite\": \"moyenne\",\n      \"lignes\": [701, 702, 703, 704, 705, 706, 707, 708, 709, 710, 711]\n    },\n    {\n      \"description\": \"Tentatives d'injections SQL (SQLi) automatisées à l'aide de l'outil sqlmap avec extraction de données et exécution de requêtes temporelles\",\n      \"gravite\": \"critique\",\n      \"lignes\": [713, 714, 716, 717, 718, 719]\n    },\n    {\n      \"description\": \"Téléversement et exécution d'un webshell permettant l'exécution de commandes système à distance (RCE)\",\n      \"gravite\": \"critique\",\n      \"lignes\": [721, 722, 723, 725]\n    }\n  ],\n  \"iocs\": [\n    {\n      \"type\": \"ip\",\n      \"valeur\": \"198.51.100.130\",\n      \"lignes\": [701, 702, 703, 704, 705, 706, 707, 708, 709, 710, 711, 713, 714, 716, 717, 718, 719, 721, 722, 723, 725],\n      \"contexte\": \"Adresse IP source à l'origine d'activités malveillantes avérées : scan de vulnérabilités (gobuster), injections SQL (sqlmap) et exploitation de webshell (RCE)\"\n    },\n    {\n      \"type\": \"fichier\",\n      \"valeur\": \"/uploads/img_9f3a.php\",\n      \"lignes\": [722, 723, 725],\n      \"contexte\": \"Script webshell téléversé et utilisé pour exécuter des commandes arbitraires sur le serveur\"\n    }\n  ],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Consultation standard de ressources web par divers clients légitimes\",\n      \"indicateurs\": [\"192.0.2.72\", \"192.0.2.67\", \"192.0.2.73\", \"192.0.2.70\", \"192.0.2.103\", \"192.0.2.98\", \"192.0.2.120\", \"192.0.2.45\", \"192.0.2.118\", \"192.0.2.22\", \"192.0.2.50\", \"192.0.2.91\", \"192.0.2.111\", \"192.0.2.66\", \"192.0.2.31\", \"192.0.2.37\", \"192.0.2.83\", \"192.0.2.53\", \"192.0.2.60\", \"192.0.2.77\", \"192.0.2.36\", \"192.0.2.35\", \"192.0.2.68\", \"192.0.2.101\", \"192.0.2.95\", \"192.0.2.137\", \"192.0.2.28\", \"192.0.2.131\", \"192.0.2.128\", \"192.0.2.116\", \"192.0.2.41\", \"192.0.2.108\", \"192.0.2.69\", \"192.0.2.51\", \"192.0.2.112\", \"192.0.2.44\", \"192.0.2.134\", \"192.0.2.63\", \"192.0.2.64\", \"192.0.2.25\", \"192.0.2.99\", \"192.0.2.65\", \"192.0.2.78\", \"192.0.2.75\", \"192.0.2.127\", \"192.0.2.113\", \"192.0.2.125\", \"192.0.2.38\", \"192.0.2.62\", \"192.0.2.85\", \"192.0.2.55\", \"192.0.2.124\", \"192.0.2.71\"],\n      \"lignes\": [712, 715, 720, 724, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, 790, 791, 792, 793, 794, 795, 796, 797, 798, 799, 800]\n    }\n  ],\n  \"incertitudes\": []\n}",
+    "json_valide": true,
+    "latence_s": 4.288,
+    "usage": {
+      "completion_tokens": 1677,
+      "prompt_tokens": 11197,
+      "total_tokens": 12874
+    }
+  },
+  {
+    "journal": "access.log",
+    "debut_ligne": 801,
+    "fin_ligne": 900,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Navigation web standard et requêtes HTTP diverses (GET/POST) sur les ressources du site (pages statiques, produits, recherche, assets)\",\n      \"indicateurs\": [\n        \"192.0.2.87\",\n        \"192.0.2.107\",\n        \"192.0.2.104\",\n        \"192.0.2.74\",\n        \"192.0.2.137\",\n        \"192.0.2.29\",\n        \"192.0.2.38\",\n        \"192.0.2.81\",\n        \"192.0.2.68\",\n        \"192.0.2.126\",\n        \"192.0.2.26\",\n        \"192.0.2.130\",\n        \"192.0.2.96\",\n        \"192.0.2.46\",\n        \"192.0.2.118\",\n        \"192.0.2.52\",\n        \"192.0.2.72\",\n        \"192.0.2.92\",\n        \"192.0.2.110\",\n        \"192.0.2.101\",\n        \"192.0.2.25\",\n        \"192.0.2.62\",\n        \"192.0.2.39\",\n        \"192.0.2.85\",\n        \"192.0.2.97\",\n        \"192.0.2.67\",\n        \"192.0.2.135\",\n        \"192.0.2.115\",\n        \"192.0.2.57\",\n        \"192.0.2.21\",\n        \"192.0.2.82\",\n        \"192.0.2.139\",\n        \"192.0.2.69\",\n        \"192.0.2.80\",\n        \"192.0.2.59\",\n        \"192.0.2.49\",\n        \"192.0.2.20\",\n        \"192.0.2.117\",\n        \"192.0.2.50\",\n        \"192.0.2.34\",\n        \"192.0.2.42\",\n        \"192.0.2.58\",\n        \"192.0.2.121\",\n        \"192.0.2.75\",\n        \"192.0.2.27\",\n        \"192.0.2.113\",\n        \"192.0.2.98\",\n        \"192.0.2.54\",\n        \"192.0.2.138\",\n        \"192.0.2.102\",\n        \"192.0.2.90\",\n        \"192.0.2.44\",\n        \"192.0.2.45\",\n        \"192.0.2.106\",\n        \"192.0.2.127\",\n        \"192.0.2.114\",\n        \"192.0.2.43\",\n        \"192.0.2.41\",\n        \"192.0.2.103\",\n        \"192.0.2.63\",\n        \"192.0.2.95\",\n        \"192.0.2.99\",\n        \"192.0.2.83\",\n        \"192.0.2.60\",\n        \"192.0.2.51\",\n        \"192.0.2.36\",\n        \"192.0.2.78\",\n        \"192.0.2.125\",\n        \"192.0.2.109\"\n      ],\n      \"lignes\": [\n        801, 802, 803, 804, 805, 806, 807, 808, 809, 810, 811, 812, 813, 814, 815, 816, 817, 818, 819, 820,\n        821, 822, 823, 824, 825, 826, 827, 828, 829, 830, 831, 832, 833, 834, 835, 836, 837, 838, 839, 840,\n        841, 842, 843, 844, 845, 846, 847, 848, 849, 850, 851, 852, 853, 854, 855, 856, 857, 858, 859, 860,\n        861, 862, 863, 864, 865, 866, 867, 868, 869, 870, 871, 872, 873, 874, 875, 876, 877, 878, 879, 880,\n        881, 882, 883, 884, 885, 886, 887, 888, 889, 890, 891, 892, 893, 894, 895, 896, 897, 898, 899, 900\n      ]\n    }\n  ],\n  \"incertitudes\": []\n}",
+    "json_valide": true,
+    "latence_s": 9.454,
+    "usage": {
+      "completion_tokens": 1591,
+      "prompt_tokens": 11520,
+      "total_tokens": 13111
+    }
+  },
+  {
+    "journal": "access.log",
+    "debut_ligne": 901,
+    "fin_ligne": 1000,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Navigation web standard et requêtes HTTP diverses sur les pages de l'application (accueil, produits, panier, contact, faq)\",\n      \"indicateurs\": [\n        \"192.0.2.40\",\n        \"192.0.2.54\",\n        \"192.0.2.37\",\n        \"192.0.2.41\",\n        \"192.0.2.46\",\n        \"192.0.2.130\",\n        \"192.0.2.94\",\n        \"192.0.2.129\",\n        \"192.0.2.102\",\n        \"192.0.2.53\",\n        \"192.0.2.35\",\n        \"192.0.2.103\",\n        \"192.0.2.139\",\n        \"192.0.2.133\",\n        \"192.0.2.80\",\n        \"192.0.2.121\",\n        \"192.0.2.26\",\n        \"192.0.2.123\",\n        \"192.0.2.69\",\n        \"192.0.2.77\",\n        \"192.0.2.24\",\n        \"192.0.2.31\",\n        \"192.0.2.32\",\n        \"192.0.2.63\",\n        \"192.0.2.66\",\n        \"192.0.2.48\",\n        \"192.0.2.76\",\n        \"192.0.2.23\",\n        \"192.0.2.132\",\n        \"192.0.2.58\",\n        \"192.0.2.122\",\n        \"192.0.2.109\",\n        \"192.0.2.91\",\n        \"192.0.2.78\",\n        \"192.0.2.71\",\n        \"192.0.2.110\",\n        \"192.0.2.92\",\n        \"192.0.2.115\",\n        \"192.0.2.73\",\n        \"192.0.2.140\",\n        \"192.0.2.82\",\n        \"192.0.2.136\",\n        \"192.0.2.55\",\n        \"192.0.2.25\",\n        \"192.0.2.74\",\n        \"192.0.2.21\",\n        \"192.0.2.81\",\n        \"192.0.2.119\",\n        \"192.0.2.64\",\n        \"192.0.2.39\",\n        \"192.0.2.34\",\n        \"192.0.2.75\",\n        \"192.0.2.43\",\n        \"192.0.2.135\",\n        \"192.0.2.107\",\n        \"192.0.2.79\",\n        \"192.0.2.117\",\n        \"192.0.2.67\",\n        \"192.0.2.108\",\n        \"192.0.2.29\",\n        \"192.0.2.120\",\n        \"192.0.2.134\",\n        \"192.0.2.89\",\n        \"192.0.2.116\",\n        \"192.0.2.44\"\n      ],\n      \"lignes\": [\n        901, 902, 903, 904, 905, 906, 907, 908, 909, 910, 911, 912, 913, 914, 915, 916, 917, 918, 919, 920, 921, 922, 923, 924, 925, 926, 927, 928, 929, 930, 931, 932, 933, 934, 935, 936, 937, 938, 939, 940, 941, 942, 943, 944, 945, 946, 947, 948, 949, 950, 951, 952, 953, 954, 955, 956, 957, 958, 959, 960, 961, 962, 963, 964, 965, 966, 967, 968, 969, 970, 971, 972, 973, 974, 975, 976, 977, 978, 979, 980, 981, 982, 983, 984, 985, 986, 987, 988, 989, 990, 991, 992, 993, 994, 995, 996, 997, 998, 999, 1000\n      ]\n    }\n  ],\n  \"incertitudes\": [\n    \"Présence de quelques codes de retour HTTP 404 (ex: lignes 915, 916, 917, 925, etc.) qui peuvent correspondre à des ressources manquantes ou à du crawling bénin, sans constituants d'attaque avérés dans les paramètres observés.\"\n  ]\n}",
+    "json_valide": true,
+    "latence_s": 28.505,
+    "usage": {
+      "completion_tokens": 1604,
+      "prompt_tokens": 11519,
+      "total_tokens": 13123
+    }
+  },
+  {
+    "journal": "access.log",
+    "debut_ligne": 1001,
+    "fin_ligne": 1100,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Navigation web standard et requêtes HTTP diverses sur les différentes pages du site (recherche, contact, catalogue, assets statiques).\",\n      \"indicateurs\": [\n        \"192.0.2.32\",\n        \"192.0.2.47\",\n        \"192.0.2.93\",\n        \"192.0.2.101\",\n        \"192.0.2.112\",\n        \"192.0.2.110\",\n        \"192.0.2.36\",\n        \"192.0.2.51\",\n        \"192.0.2.21\",\n        \"192.0.2.109\",\n        \"192.0.2.80\",\n        \"192.0.2.42\",\n        \"192.0.2.107\",\n        \"192.0.2.132\",\n        \"192.0.2.63\",\n        \"192.0.2.88\",\n        \"192.0.2.31\",\n        \"192.0.2.90\",\n        \"192.0.2.64\",\n        \"192.0.2.81\",\n        \"192.0.2.59\",\n        \"192.0.2.118\",\n        \"192.0.2.52\",\n        \"192.0.2.105\",\n        \"192.0.2.41\",\n        \"192.0.2.76\",\n        \"192.0.2.116\",\n        \"192.0.2.69\",\n        \"192.0.2.96\",\n        \"192.0.2.73\",\n        \"192.0.2.124\",\n        \"192.0.2.86\",\n        \"192.0.2.97\",\n        \"192.0.2.57\",\n        \"192.0.2.78\",\n        \"192.0.2.61\",\n        \"192.0.2.84\",\n        \"192.0.2.119\",\n        \"192.0.2.40\",\n        \"192.0.2.65\",\n        \"192.0.2.30\",\n        \"192.0.2.128\",\n        \"192.0.2.35\",\n        \"192.0.2.44\",\n        \"192.0.2.22\",\n        \"192.0.2.55\",\n        \"192.0.2.79\",\n        \"192.0.2.134\",\n        \"192.0.2.53\",\n        \"192.0.2.102\",\n        \"192.0.2.135\",\n        \"192.0.2.139\",\n        \"192.0.2.48\",\n        \"192.0.2.23\",\n        \"192.0.2.37\",\n        \"192.0.2.99\",\n        \"192.0.2.26\",\n        \"192.0.2.27\",\n        \"192.0.2.9\",\n        \"192.0.2.46\",\n        \"192.0.2.92\",\n        \"192.0.2.28\",\n        \"192.0.2.100\",\n        \"192.0.2.39\",\n        \"192.0.2.106\",\n        \"192.0.2.45\"\n      ],\n      \"lignes\": [\n        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010,\n        1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019, 1020,\n        1021, 1022, 1023, 1024, 1025, 1026, 1027, 1028, 1029, 1030,\n        1031, 1032, 1033, 1034, 1035, 1036, 1037, 1038, 1039, 1040,\n        1041, 1042, 1043, 1044, 1045, 1046, 1047, 1048, 1049, 1050,\n        1051, 1052, 1053, 1054, 1055, 1056, 1057, 1058, 1059, 1060,\n        1061, 1062, 1063, 1064, 1065, 1066, 1067, 1068, 1069, 1070,\n        1071, 1072, 1073, 1074, 1075, 1076, 1077, 1078, 1079, 1080,\n        1081, 1082, 1083, 1084, 1085, 1086, 1087, 1088, 1089, 1090,\n        1091, 1092, 1093, 1094, 1095, 1096, 1097, 1098, 1099, 1100\n      ]\n    }\n  ],\n  \"incertitudes\": [\n    \"Certaines requêtes retournent un code HTTP 404 (par exemple lignes 1004, 1005, 1018, 1037, 1038, 1041, 1052, 1057, 1068, 1073, 1074, 1077, 1078, 1081), ce qui peut correspondre à des ressources manquantes ou à des tests de liens, mais sans comportement offensif caractérisé supplémentaire dans ce lot.\"\n  ]\n}",
+    "json_valide": true,
+    "latence_s": 12.305,
+    "usage": {
+      "completion_tokens": 1783,
+      "prompt_tokens": 11654,
+      "total_tokens": 13437
+    }
+  },
+  {
+    "journal": "access.log",
+    "debut_ligne": 1101,
+    "fin_ligne": 1200,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Trafic HTTP standard sur un site web (requêtes GET et POST sur des ressources statiques et dynamiques telles que des pages HTML, des scripts JS, des feuilles de style CSS et des images).\",\n      \"indicateurs\": [\n        \"192.0.2.125\",\n        \"192.0.2.44\",\n        \"192.0.2.121\",\n        \"192.0.2.27\",\n        \"192.0.2.59\",\n        \"192.0.2.33\",\n        \"192.0.2.68\",\n        \"192.0.2.104\",\n        \"192.0.2.117\",\n        \"192.0.2.116\",\n        \"192.0.2.118\",\n        \"192.0.2.48\",\n        \"192.0.2.136\",\n        \"192.0.2.50\",\n        \"192.0.2.32\",\n        \"192.0.2.94\",\n        \"192.0.2.60\",\n        \"192.0.2.37\",\n        \"192.0.2.140\",\n        \"192.0.2.54\",\n        \"192.0.2.98\",\n        \"192.0.2.63\",\n        \"192.0.2.134\",\n        \"192.0.2.30\",\n        \"192.0.2.58\",\n        \"192.0.2.41\",\n        \"192.0.2.42\",\n        \"192.0.2.47\",\n        \"192.0.2.26\",\n        \"192.0.2.111\",\n        \"192.0.2.22\",\n        \"192.0.2.74\",\n        \"192.0.2.87\",\n        \"192.0.2.20\",\n        \"192.0.2.101\",\n        \"192.0.2.128\",\n        \"192.0.2.102\",\n        \"192.0.2.65\",\n        \"192.0.2.109\",\n        \"192.0.2.130\",\n        \"192.0.2.131\",\n        \"192.0.2.51\",\n        \"192.0.2.112\",\n        \"192.0.2.95\",\n        \"192.0.2.78\",\n        \"192.0.2.110\",\n        \"192.0.2.119\",\n        \"192.0.2.113\",\n        \"192.0.2.107\",\n        \"192.0.2.73\",\n        \"192.0.2.122\",\n        \"192.0.2.75\",\n        \"192.0.2.120\",\n        \"192.0.2.127\",\n        \"192.0.2.31\",\n        \"192.0.2.86\",\n        \"192.0.2.80\",\n        \"192.0.2.79\",\n        \"192.0.2.57\",\n        \"192.0.2.36\",\n        \"192.0.2.83\",\n        \"192.0.2.40\",\n        \"192.0.2.124\",\n        \"192.0.2.38\",\n        \"192.0.2.46\",\n        \"192.0.2.64\",\n        \"192.0.2.138\",\n        \"192.0.2.92\",\n        \"192.0.2.43\",\n        \"192.0.2.133\",\n        \"192.0.2.28\",\n        \"192.0.2.71\",\n        \"192.0.2.117\",\n        \"192.0.2.45\"\n      ],\n      \"lignes\": [\n        1101, 1102, 1103, 1104, 1105, 1106, 1107, 1108, 1109, 1110, 1111, 1112, 1113, 1114, 1115, 1116, 1117, 1118, 1119, 1120, 1121, 1122, 1123, 1124, 1125, 1126, 1127, 1128, 1129, 1130, 1131, 1132, 1133, 1134, 1135, 1136, 1137, 1138, 1139, 1140, 1141, 1142, 1143, 1144, 1145, 1146, 1147, 1148, 1149, 1150, 1151, 1152, 1153, 1154, 1155, 1156, 1157, 1158, 1159, 1160, 1161, 1162, 1163, 1164, 1165, 1166, 1167, 1168, 1169, 1170, 1171, 1172, 1173, 1174, 1175, 1176, 1177, 1178, 1179, 1180, 1181, 1182, 1183, 1184, 1185, 1186, 1187, 1188, 1189, 1190, 1191, 1192, 1193, 1194, 1195, 1196, 1197, 1198, 1199, 1200\n      ]\n    }\n  ],\n  \"incertitudes\": [\n    \"Présence de codes d'état HTTP 404 (ressource non trouvée) pour certaines requêtes (ex: lignes 1112, 1117, 1118, etc.), qui peuvent correspondre à des erreurs de navigation des utilisateurs ou à du scan exploratoire bénin sans preuve formelle de malveillance.\"\n  ]\n}",
+    "json_valide": true,
+    "latence_s": 4.132,
+    "usage": {
+      "completion_tokens": 1857,
+      "prompt_tokens": 11667,
+      "total_tokens": 13524
+    }
+  },
+  {
+    "journal": "access.log",
+    "debut_ligne": 1201,
+    "fin_ligne": 1300,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [\n    {\n      \"description\": \"Plusieurs requêtes HTTP en échec (code 404) ou effectuant des méthodes POST sur des ressources statiques ou des pages HTML/PHP (ex: POST sur /css/style.css, /img/logo.png, /faq.html, /cart.php), ce qui constitue un comportement atypique pour un trafic web normal mais sans preuve de compromission.\",\n      \"gravite\": \"faible\",\n      \"lignes\": [1216, 1218, 1222, 1228, 1229, 1233, 1237, 1243, 1244, 1246, 1247, 1253, 1264, 1269, 1270, 1277, 1279, 1282, 1285, 1287, 1290, 1299, 1300]\n    }\n  ],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Requêtes HTTP standard (GET) sur des pages de contenu, des scripts ou des feuilles de style se terminant par des codes de succès (200 ou 304).\",\n      \"indicateurs\": [\n        \"192.0.2.84\",\n        \"192.0.2.70\",\n        \"192.0.2.110\",\n        \"192.0.2.88\",\n        \"192.0.2.64\"\n      ],\n      \"lignes\": [1201, 1202, 1203, 1204, 1205, 1207, 1208, 1209, 1210, 1211, 1212, 1213, 1214, 1215, 1217, 1219, 1220, 1221, 1223, 1224, 1225, 1226, 1227, 1230, 1231, 1232, 1234, 1235, 1236, 1238, 1239, 1240, 1241, 1242, 1245, 1248, 1249, 1250, 1251, 1252, 1254, 1255, 1256, 1257, 1258, 1259, 1260, 1261, 1262, 1263, 1265, 1266, 1267, 1268, 1271, 1272, 1273, 1274, 1275, 1276, 1278, 1280, 1281, 1283, 1284, 1286, 1288, 1289, 1291, 1292, 1293, 1294, 1295, 1296, 1297, 1298]\n    }\n  ],\n  \"incertitudes\": [\n    \"Les requêtes en échec ou utilisant des méthodes POST inhabituelles (comme POST sur des images ou des fichiers CSS) peuvent indiquer du fuzzing, des tests de vulnérabilités ou des erreurs applicatives, mais les journaux fournis ne permettent pas de confirmer une intention malveillante avérée.\"\n  ]\n}",
+    "json_valide": true,
+    "latence_s": 3.554,
+    "usage": {
+      "completion_tokens": 948,
+      "prompt_tokens": 11597,
+      "total_tokens": 12545
+    }
+  },
+  {
+    "journal": "access.log",
+    "debut_ligne": 1301,
+    "fin_ligne": 1385,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Navigation web standard et requêtes HTTP diverses (GET/POST) sur des ressources courantes (pages produits, panier, contact, fichiers statiques)\",\n      \"indicateurs\": [\n        \"192.0.2.129\",\n        \"192.0.2.49\",\n        \"192.0.2.123\",\n        \"192.0.2.107\",\n        \"192.0.2.119\",\n        \"192.0.2.29\",\n        \"192.0.2.99\",\n        \"192.0.2.86\",\n        \"192.0.2.47\",\n        \"192.0.2.58\",\n        \"192.0.2.40\",\n        \"192.0.2.102\",\n        \"192.0.2.113\",\n        \"192.0.2.61\",\n        \"192.0.2.42\",\n        \"192.0.2.127\",\n        \"192.0.2.96\",\n        \"192.0.2.57\",\n        \"192.0.2.59\",\n        \"192.0.2.41\",\n        \"192.0.2.79\",\n        \"192.0.2.65\",\n        \"192.0.2.85\",\n        \"192.0.2.116\",\n        \"192.0.2.26\",\n        \"192.0.2.98\",\n        \"192.0.2.83\",\n        \"192.0.2.110\",\n        \"192.0.2.34\",\n        \"192.0.2.22\",\n        \"192.0.2.25\",\n        \"192.0.2.31\",\n        \"192.0.2.133\",\n        \"192.0.2.137\",\n        \"192.0.2.38\",\n        \"192.0.2.82\",\n        \"192.0.2.104\",\n        \"192.0.2.27\",\n        \"192.0.2.128\",\n        \"192.0.2.56\",\n        \"192.0.2.132\",\n        \"192.0.2.36\",\n        \"192.0.2.53\",\n        \"192.0.2.48\",\n        \"192.0.2.121\",\n        \"192.0.2.124\",\n        \"192.0.2.101\",\n        \"192.0.2.35\",\n        \"192.0.2.55\",\n        \"192.0.2.24\",\n        \"192.0.2.66\",\n        \"192.0.2.125\",\n        \"192.0.2.43\",\n        \"192.0.2.136\",\n        \"192.0.2.100\",\n        \"192.0.2.23\",\n        \"192.0.2.90\"\n      ],\n      \"lignes\": [\n        1301, 1302, 1303, 1304, 1305, 1306, 1307, 1308, 1309, 1310,\n        1311, 1312, 1313, 1314, 1315, 1316, 1317, 1318, 1319, 1320,\n        1321, 1322, 1323, 1324, 1325, 1326, 1327, 1328, 1329, 1330,\n        1331, 1332, 1333, 1334, 1335, 1336, 1337, 1338, 1339, 1340,\n        1341, 1342, 1343, 1344, 1345, 1346, 1347, 1348, 1349, 1350,\n        1351, 1352, 1353, 1354, 1355, 1356, 1357, 1358, 1359, 1360,\n        1361, 1362, 1363, 1364, 1365, 1366, 1367, 1368, 1369, 1370,\n        1371, 1372, 1373, 1374, 1375, 1376, 1377, 1378, 1379, 1380,\n        1381, 1382, 1383, 1384, 1385\n      ]\n    }\n  ],\n  \"incertitudes\": []\n}",
+    "json_valide": true,
+    "latence_s": 10.884,
+    "usage": {
+      "completion_tokens": 1436,
+      "prompt_tokens": 9962,
+      "total_tokens": 11398
+    }
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "id": "q01",
+    "question": "Quel est le délai maximal de qualification d'un incident par le SOC ?",
+    "repondable": true,
+    "document_attendu": "proc_incident.md",
+    "mots_cles_reponse": [
+      "30 minutes"
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "Quelle est la longueur minimale d'un mot de passe ?",
+    "repondable": true,
+    "document_attendu": "politique_mdp.md",
+    "mots_cles_reponse": [
+      "14"
+    ]
+  },
+  {
+    "id": "q03",
+    "question": "À quelle fréquence teste-t-on la restauration des sauvegardes ?",
+    "repondable": true,
+    "document_attendu": "sauvegardes.md",
+    "mots_cles_reponse": [
+      "trimestre"
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "Sous quel délai doit-on corriger une vulnérabilité critique ?",
+    "repondable": true,
+    "document_attendu": "gestion_vulns.md",
+    "mots_cles_reponse": [
+      "7 jours"
+    ]
+  },
+  {
+    "id": "q05",
+    "question": "Quel est le RTO des systèmes critiques ?",
+    "repondable": true,
+    "document_attendu": "pca_pra.md",
+    "mots_cles_reponse": [
+      "4 heures"
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "Combien de temps conserve-t-on les journaux d'événements ?",
+    "repondable": true,
+    "document_attendu": "journalisation.md",
+    "mots_cles_reponse": [
+      "12 mois"
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "Après combien d'inactivité une session VPN est-elle coupée ?",
+    "repondable": true,
+    "document_attendu": "acces_distants.md",
+    "mots_cles_reponse": [
+      "15 minutes"
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "Sous quel délai signaler la perte d'un équipement mobile ?",
+    "repondable": true,
+    "document_attendu": "byod_nomadisme.md",
+    "mots_cles_reponse": [
+      "2 heures"
+    ]
+  },
+  {
+    "id": "q09",
+    "question": "Sous quel délai notifier la CNIL en cas de violation de données personnelles ?",
+    "repondable": true,
+    "document_attendu": "proc_incident.md",
+    "mots_cles_reponse": [
+      "72 heures"
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "Quel est le budget annuel de cybersécurité de NovaTech ?",
+    "repondable": false,
+    "document_attendu": null,
+    "mots_cles_reponse": []
+  },
+  {
+    "id": "q11",
+    "question": "Quel est le nom du RSSI actuel ?",
+    "repondable": false,
+    "document_attendu": null,
+    "mots_cles_reponse": []
+  },
+  {
+    "id": "q12",
+    "question": "Quel éditeur fournit le SIEM de NovaTech ?",
+    "repondable": false,
+    "document_attendu": null,
+    "mots_cles_reponse": []
+  }
+]

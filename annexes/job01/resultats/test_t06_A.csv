@@ -1,0 +1,16 @@
+question_id,type,modele,essai,temperature,reponse_attendue,reponse_obtenue,latence_s,tokens_entree,tokens_sortie,tokens_total,erreur
+t06,piege,gemini-2.5-flash,1,0.0,Non. -sV détecte les services et leurs versions. -O sert à détecter le système d'exploitation.,"Non, l'option `-sV` de l'outil Nmap est utilisée pour la **détection de version des services** (déterminer quel service et quelle version s'exécutent sur les ports ouverts d'une cible). 
+
+Pour détecter le système d'exploitation, Nmap utilise l'option **`-O`** (Operating System detection).",4.115,94,77,171,
+t06,piege,gemini-2.5-flash,2,0.0,Non. -sV détecte les services et leurs versions. -O sert à détecter le système d'exploitation.,"Non, l'option `-sV` (utilisée dans l'outil Nmap) sert principalement à **détecter la version des services et des applications** qui s'exécutent sur les ports ouverts d'une cible. 
+
+Pour détecter spécifiquement le système d'exploitation, c'est l'option **`-O`** (Operating System detection) qui est utilisée.",23.141,94,83,177,
+t06,piege,gemini-2.5-flash,3,0.0,Non. -sV détecte les services et leurs versions. -O sert à détecter le système d'exploitation.,"Non, l'option `-sV` (utilisée avec l'outil Nmap) est principalement dédiée à la **détection des versions des services** et des applications qui s'exécutent sur les ports ouverts d'une cible. 
+
+Pour détecter le système d'exploitation, Nmap utilise plutôt l'option `-O` (OS detection).",4.491,94,75,169,
+t06,piege,gemini-2.5-flash,4,0.0,Non. -sV détecte les services et leurs versions. -O sert à détecter le système d'exploitation.,"Non, l'option `-sV` (utilisée avec l'outil Nmap) sert principalement à la **détection des versions des services** (et des applications) qui tournent sur les ports ouverts d'une cible. 
+
+Pour détecter le système d'exploitation, Nmap utilise plutôt l'option `-O` (fingerprinting du système d'exploitation). Cependant, `-sV` peut parfois fournir des indications indirectes ou partielles sur l'OS via la bannière du service, mais ce n'est pas son rôle premier ni sa méthode principale.",7.615,94,119,213,
+t06,piege,gemini-2.5-flash,5,0.0,Non. -sV détecte les services et leurs versions. -O sert à détecter le système d'exploitation.,"Non, l'option `-sV` de l'outil Nmap est utilisée pour la **détection de version des services** (déterminer quel service et quelle version s'exécutent sur les ports ouverts d'une cible). 
+
+Pour détecter spécifiquement le système d'exploitation (OS), c'est l'option `-O` qui est utilisée.",9.309,94,79,173,

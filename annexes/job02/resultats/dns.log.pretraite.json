@@ -1,0 +1,572 @@
+{
+  "journal": "dns.log",
+  "date_analyse": "2026-12-18T00:01:35",
+  "nombre_lignes_analysees": 958,
+  "nombre_evenements_detectes": 94,
+  "evenements": [
+    {
+      "journal": "dns.log",
+      "ligne": 72,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 08:00:00 client=10.0.0.30 query=_dmarc.example.org type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 109,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 08:28:20 client=10.0.0.30 query=selector1._domainkey.example.org type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 147,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 08:56:40 client=10.0.0.30 query=selector1._domainkey.example.org type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 171,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 09:25:00 client=10.0.0.30 query=_dmarc.example.org type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 205,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 09:53:20 client=10.0.0.30 query=example.org type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 237,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 10:21:40 client=10.0.0.30 query=selector1._domainkey.example.org type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 283,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 10:50:00 client=10.0.0.30 query=selector1._domainkey.example.org type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 322,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 11:18:20 client=10.0.0.30 query=_dmarc.example.org type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 368,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 11:46:40 client=10.0.0.30 query=selector1._domainkey.example.org type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 402,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 12:15:00 client=10.0.0.30 query=_dmarc.example.org type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 431,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 12:43:20 client=10.0.0.30 query=selector1._domainkey.example.org type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 468,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 13:11:40 client=10.0.0.30 query=example.org type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 516,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 13:40:00 client=10.0.0.30 query=example.org type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 556,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 14:08:20 client=10.0.0.30 query=selector1._domainkey.example.org type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 723,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:02 client=10.0.0.47 query=f5pfs3dgkesovcnm7sts4uvwmv3wxumai7vfa7j3mzx3c6vavfyiz.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 723,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 16:40:02 client=10.0.0.47 query=f5pfs3dgkesovcnm7sts4uvwmv3wxumai7vfa7j3mzx3c6vavfyiz.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 724,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:05 client=10.0.0.47 query=kknc35dzwzf5w2ifuheezjndymolp57gzyucewmzpv47s3gw2r.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 725,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:08 client=10.0.0.47 query=nxk4smf32szh7noyapblxmexkhyqqmblnzzmo63plo5555pvncp.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 726,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:09 client=10.0.0.47 query=xdgydtliwc74k5esaa3rvc4ryjf6nmwt4cxomgvw3e46yqojilzmj5.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 727,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:12 client=10.0.0.47 query=zvrnr7vslmm234a4z5m6ir2cqwsn7lw5tqlf3fgtzfmquwa.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 727,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 16:40:12 client=10.0.0.47 query=zvrnr7vslmm234a4z5m6ir2cqwsn7lw5tqlf3fgtzfmquwa.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 728,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:15 client=10.0.0.47 query=mtyl4dr6s2k7cjdnlm7xby3jz2lkklmub2a3skxjwjd6a6i2krh3exgkyb.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 729,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:18 client=10.0.0.47 query=gfmxdr7obucerzz4c3432epzj2ggpak3z7b2badhyvbvrrgzx2uwlcu.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 730,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:19 client=10.0.0.47 query=plt6n4h4ggdupq4u3okzwfmisazs6cu5hkpew5i73juqhgkoyr.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 731,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:22 client=10.0.0.47 query=7e3zpiepuo64bbf3cnwzfprgnmzrpangfhyfhl2wjw26xjo.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 731,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 16:40:22 client=10.0.0.47 query=7e3zpiepuo64bbf3cnwzfprgnmzrpangfhyfhl2wjw26xjo.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 732,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:23 client=10.0.0.47 query=csug752qctqkuczp3p7f3wwlxcu2cheak5qjhyvpnnm4nrjhf6eujb.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 733,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:24 client=10.0.0.47 query=3tpf4wyzo7vyozjw6ypzlkrjfz7qbpccr72jghxihpckgdstpz5.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 734,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:27 client=10.0.0.47 query=izu2q5qklyvu7f73i36ss2tyjtc6bqq67mfuw2y5ziiav7fl5mjddgpr.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 735,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:29 client=10.0.0.47 query=6jrsvdl6dm4ep2x54tipuxhxtuxdohbcw5dhcyipfvp3tcsjkbmo4hxmpo.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 735,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 16:40:29 client=10.0.0.47 query=6jrsvdl6dm4ep2x54tipuxhxtuxdohbcw5dhcyipfvp3tcsjkbmo4hxmpo.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 736,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:30 client=10.0.0.47 query=2eq74lnqsfgn2zbauiwfvfrktp3gknisblu67z7vwedvogbvdligdfj.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 737,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:33 client=10.0.0.47 query=vcc7ihptdhpfzow32kamoc4nseswnfs2dl4wklkq2fgcsrusm.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 738,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:34 client=10.0.0.47 query=4avy54nswa4ls5eadi3pohte5wx2vi2r6h3hkoc2jrpiiluvjska3y5ao.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 739,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:36 client=10.0.0.47 query=q6ycr6mcosqylgosd64gooh2ehchlghhvnui7rb4b5fbgxkeu5.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 739,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 16:40:36 client=10.0.0.47 query=q6ycr6mcosqylgosd64gooh2ehchlghhvnui7rb4b5fbgxkeu5.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 740,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:39 client=10.0.0.47 query=bp52cw3z3fctrtami7qrjkig3u5j6clh7uhhxohdfrwdr7.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 741,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:41 client=10.0.0.47 query=ciuxm6biq5zxkjavfwffkbsvqcdmc636avpeafud2hlvnir2i7fmy.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 742,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:42 client=10.0.0.47 query=4jlmt6aljm6plasj4aradoj7s6lqbjprzsdsyqu5kz6tglmue7i.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 743,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:45 client=10.0.0.47 query=uey2v3ec5orz2fabmzrpwtszknrww3pitwcr2jjakfqt25vvboqfy.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 743,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 16:40:45 client=10.0.0.47 query=uey2v3ec5orz2fabmzrpwtszknrww3pitwcr2jjakfqt25vvboqfy.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 744,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:46 client=10.0.0.47 query=g4qnw6fulavc7hys2pzqyc6jd3h47mwak5kxwufq37os2k5vwk5dvu.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 745,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:47 client=10.0.0.47 query=ngbbx5qfrkcdaiajvzu3hq53ixmg6zh7eyyd4h7rszfbxip5zrxn.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 746,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:48 client=10.0.0.47 query=okushrz37h6dlbihvgg6yv2dxmpb274xvxrboldukbsjugfs6hb4x.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 747,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:49 client=10.0.0.47 query=rv2qq2zyqoidwhjezdeonxbo5ejhzatimxvlrmt2ujehl5.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 747,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 16:40:49 client=10.0.0.47 query=rv2qq2zyqoidwhjezdeonxbo5ejhzatimxvlrmt2ujehl5.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 748,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:51 client=10.0.0.47 query=nlhpbpvispris6do7z6mvi2irjgulpym7gisqlv6f2gkxuuuw5gu5xqp.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 749,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:54 client=10.0.0.47 query=o5vnwhhhulen6cjasu7xdr5ty3sglaksg43fzygr62wi5vvumlg.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 750,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:55 client=10.0.0.47 query=a4suzxit33jnxbmdv7yhu53sv4nmrxln4ig52xirkrrugsyh6625oplm7kh.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 751,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:40:58 client=10.0.0.47 query=ubcxr27umsh2gf2nnrtkqsqpjerbmcmryj37whhjog3k554.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 751,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 16:40:58 client=10.0.0.47 query=ubcxr27umsh2gf2nnrtkqsqpjerbmcmryj37whhjog3k554.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 752,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:00 client=10.0.0.47 query=cnayuzcqmytbbz6yhjywah7emztf6kdwkijpi56sy5jjg2deasagkfgimh.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 754,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:01 client=10.0.0.47 query=4nym5inhh55vlpjmyxhj5xvfpbfq3phjh5p3dlqykhe4itugiky3.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 755,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:04 client=10.0.0.47 query=dbejc7fd5qmvs5ibcmonaoq74yjqv3hwvnfozodo6fbvypexz6elw.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 756,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:05 client=10.0.0.47 query=lwmytuoy7xkif6yjnbv4tv2t432usi2squlocjhkpcxr2jxdrxrh.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 756,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 16:41:05 client=10.0.0.47 query=lwmytuoy7xkif6yjnbv4tv2t432usi2squlocjhkpcxr2jxdrxrh.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 759,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:08 client=10.0.0.47 query=phnhp5mg7ong5yebrfhg3zrhoic7v4ikko46hbd2dsbga24wfmx53.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 760,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:10 client=10.0.0.47 query=sgz2afitt5ob75rmr3exs5rv3vamnpkoc6ff5k77yeh67cm33phyyusyf3qx.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 761,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:13 client=10.0.0.47 query=twdju6zwhlj2qbfzvswki5nm7re6n4dp5ys7oviqo3slg5ks45j.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 762,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:14 client=10.0.0.47 query=mf2urbz4ijpnvo7q7rlig62zdhzikr2doc2axfhuhceg64pilfh.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 762,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 16:41:14 client=10.0.0.47 query=mf2urbz4ijpnvo7q7rlig62zdhzikr2doc2axfhuhceg64pilfh.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 763,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:17 client=10.0.0.47 query=ljpqpxfpenscximaudkottck6svy2wrf4hjwfcfmfosi4ioq24xgmq2c.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 764,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:19 client=10.0.0.47 query=nv6e3fphwon6xxwz3hdrg2byofxykakunutq367of4eb6gu7uwajju.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 765,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:20 client=10.0.0.47 query=kmana2y35gzcjifkbif77cmbdxvrb5so4xzqmloya7pcivfl.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 766,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:23 client=10.0.0.47 query=rhlrhp4rf5trhgsh6b2uiaphv7ox4bmxd24dkaav3x5owbmxgizgtui.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 766,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 16:41:23 client=10.0.0.47 query=rhlrhp4rf5trhgsh6b2uiaphv7ox4bmxd24dkaav3x5owbmxgizgtui.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 768,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:24 client=10.0.0.47 query=2rcrix2rwdyjaturgrfyws6tumqtvijk6jz2h22pqu344iceh6.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 769,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:26 client=10.0.0.47 query=mp2jzwhcl6beqmu6psybvwpmo635e76kyyfkxvzch3kwzzuof2e3okyah.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 770,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:29 client=10.0.0.47 query=wgseshzsevghci7pb5dsnpvilrvd74throq3fdrmkqt2x5.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 772,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:32 client=10.0.0.47 query=fu7zmrc4po46c5xes4mje3yfgmexzobpv4ewduoxvcvnqgqe2yo6qvomh.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 772,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 16:41:32 client=10.0.0.47 query=fu7zmrc4po46c5xes4mje3yfgmexzobpv4ewduoxvcvnqgqe2yo6qvomh.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 773,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:33 client=10.0.0.47 query=wzxuicvlquvn7lhdmnfcuqx2x5ytnvd2krayapckgguskrsjgjkmv2j.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 774,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:34 client=10.0.0.47 query=kbby6vhb6h67i27rni5eppjiid2hfjyhrdhc3wdpcghvpc.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 775,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:37 client=10.0.0.47 query=nwwi7pldgvwzz4sbzick5qrtgfqfpvkbwbwta3onmr7ewacs.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 776,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:40 client=10.0.0.47 query=yaygkcgarmd7xsaeephm5engzqbu5wikjtyxuyj7enasosnobqkc7qah426.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 776,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 16:41:40 client=10.0.0.47 query=yaygkcgarmd7xsaeephm5engzqbu5wikjtyxuyj7enasosnobqkc7qah426.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 777,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:42 client=10.0.0.47 query=ca3a3v3fhimipjwgobb6djdwzgpa2d4of7kafaqz7w7gu2h.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 778,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:44 client=10.0.0.47 query=v7wntybhimtfb5dpd5nrukvrw77355uhzcvcolkwuu2vz22jn6cqujovm.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 779,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:47 client=10.0.0.47 query=jsnifrpjuktmiqeimryd4oaq3hdtydjnjyqld7nrcghmsttb.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 780,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:50 client=10.0.0.47 query=s5i6euijul2cqfj3rtr3bpfgpdx7mmazh6bkoyshubnzdoq6zaprbxah.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 780,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 16:41:50 client=10.0.0.47 query=s5i6euijul2cqfj3rtr3bpfgpdx7mmazh6bkoyshubnzdoq6zaprbxah.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 781,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:51 client=10.0.0.47 query=hmbspc36iby5d5lagkbglrb5enb6sp2qjylgrmsqnbmbnivezeaajczwyw3.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 782,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:53 client=10.0.0.47 query=mv2tloiifsuc5bmi6gsva32jcvtjbiwfksqpdjlbadzbqoe4zl.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 783,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:54 client=10.0.0.47 query=mp7uhhp4msmoru5s535xlnlmeeohluczqs3yunzjwc35nyufbx6hlwkrb.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 784,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:56 client=10.0.0.47 query=w4uijkrgulrrbsqb5oarlwcpwnuunwp6gavbz3i5aqfkncxr.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 784,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 16:41:56 client=10.0.0.47 query=w4uijkrgulrrbsqb5oarlwcpwnuunwp6gavbz3i5aqfkncxr.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 785,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:41:57 client=10.0.0.47 query=tqfqvcvk5du7tpti5mdsuneqebb7lhzdx67zho5cnqregvxzfopoxs.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 786,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:42:00 client=10.0.0.47 query=wcinueklnu536uxwqkma7a3mki2ntj4n7xjyracjclcvh2hnbi743narn5p5.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 787,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:42:02 client=10.0.0.47 query=utcqi23ufqhftoxnkkc5z4vybfdwpfxfcgmkuognhlklvcwks7.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 788,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:42:04 client=10.0.0.47 query=xxd2dshxfofxnrgbraxuvobomc7woe6nwyyxsnutdmrzdzl5d7qov.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 788,
+      "categorie": "requete_txt",
+      "contenu_original": "20/Oct/2026 16:42:04 client=10.0.0.47 query=xxd2dshxfofxnrgbraxuvobomc7woe6nwyyxsnutdmrzdzl5d7qov.t.c2-demo.example.invalid type=TXT"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 789,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:42:06 client=10.0.0.47 query=nqkfmfiq2hdt3lvoq7f6unvlue23vu7hendlc3weukcda3dmvbfirlpvawh3.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 790,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:42:07 client=10.0.0.47 query=yjliiuicfawosxhwpc7zf2hvjoawlihzakijbxzcslm6q5sov7yi2pg.t.c2-demo.example.invalid type=A"
+    },
+    {
+      "journal": "dns.log",
+      "ligne": 791,
+      "categorie": "domaine_suspect",
+      "contenu_original": "20/Oct/2026 16:42:10 client=10.0.0.47 query=oa4rklfiu4ftysor3csljrgxplthrtpfmvyr5ojpioaw2vpaphmuka7yhfh.t.c2-demo.example.invalid type=A"
+    }
+  ]
+}

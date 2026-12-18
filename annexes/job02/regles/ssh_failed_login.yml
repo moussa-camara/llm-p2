@@ -1,0 +1,18 @@
+title: SSH Multiple Authentication Failures
+id: 7c1d9e2a-4f63-4b81-9a2c-8d5e0f1a6b30
+status: experimental
+description: Detects failed SSH password authentication attempts.
+author: Moussa Camara
+date: 2026-12-17
+logsource:
+    product: linux
+    service: sshd
+detection:
+    selection:
+        message|contains: 'Failed password'
+    condition: selection
+falsepositives:
+    - Legitimate users entering an incorrect password
+level: medium
+tags:
+    - attack.t1110

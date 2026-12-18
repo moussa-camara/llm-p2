@@ -1,0 +1,142 @@
+[
+  {
+    "journal": "dns.log",
+    "debut_ligne": 1,
+    "fin_ligne": 100,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Requêtes DNS standard (A, AAAA, TXT) effectuées par des clients internes vers des domaines internes et externes cohérents.\",\n      \"indicateurs\": [\n        \"time.example.net\",\n        \"example.org\",\n        \"static.example.net\",\n        \"mail.example.org\",\n        \"api.example.com\",\n        \"intranet.corp.example\",\n        \"updates.example.net\",\n        \"docs.example.com\",\n        \"cdn.example.com\",\n        \"login.example.org\",\n        \"_dmarc.example.org\"\n      ],\n      \"lignes\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]\n    }\n  ],\n  \"incertitudes\": []\n}",
+    "json_valide": true,
+    "latence_s": 8.643,
+    "usage": {
+      "completion_tokens": 584,
+      "prompt_tokens": 4842,
+      "total_tokens": 5426
+    }
+  },
+  {
+    "journal": "dns.log",
+    "debut_ligne": 101,
+    "fin_ligne": 200,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Requêtes DNS standard de résolution de noms (types A, AAAA et TXT) effectuées par différents clients internes du réseau vers des services internes et externes légitimes.\",\n      \"indicateurs\": [\n        \"mail.example.org\",\n        \"login.example.org\",\n        \"static.example.net\",\n        \"docs.example.com\",\n        \"intranet.corp.example\",\n        \"cdn.example.com\",\n        \"selector1._domainkey.example.org\",\n        \"updates.example.net\",\n        \"example.org\",\n        \"time.example.net\",\n        \"api.example.com\",\n        \"_dmarc.example.org\"\n      ],\n      \"lignes\": [\n        101, 102, 103, 104, 105, 106, 107, 108, 109, 110, \n        111, 112, 113, 114, 115, 116, 117, 118, 119, 120, \n        121, 122, 123, 124, 125, 126, 127, 128, 129, 130, \n        131, 132, 133, 134, 135, 136, 137, 138, 139, 140, \n        141, 142, 143, 144, 145, 146, 147, 148, 149, 150, \n        151, 152, 153, 154, 155, 156, 157, 158, 159, 160, \n        161, 162, 163, 164, 165, 166, 167, 168, 169, 170, \n        171, 172, 173, 174, 175, 176, 177, 178, 179, 180, \n        181, 182, 183, 184, 185, 186, 187, 188, 189, 190, \n        191, 192, 193, 194, 195, 196, 197, 198, 199, 200\n      ]\n    }\n  ],\n  \"incertitudes\": []\n}",
+    "json_valide": true,
+    "latence_s": 8.97,
+    "usage": {
+      "completion_tokens": 734,
+      "prompt_tokens": 4949,
+      "total_tokens": 5683
+    }
+  },
+  {
+    "journal": "dns.log",
+    "debut_ligne": 201,
+    "fin_ligne": 300,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Requêtes DNS standard de postes internes vers des services et domaines internes ou externes usuels.\",\n      \"indicateurs\": [\n        \"10.0.0.12\",\n        \"10.0.0.15\",\n        \"10.0.0.21\",\n        \"10.0.0.23\",\n        \"10.0.0.30\",\n        \"10.0.0.33\",\n        \"10.0.0.41\",\n        \"10.0.0.44\",\n        \"10.0.0.47\",\n        \"10.0.0.52\",\n        \"10.0.0.60\",\n        \"10.0.0.61\"\n      ],\n      \"lignes\": [\n        201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220,\n        221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240,\n        241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260,\n        261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280,\n        281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300\n      ]\n    }\n  ],\n  \"incertitudes\": []\n}",
+    "json_valide": true,
+    "latence_s": 2.804,
+    "usage": {
+      "completion_tokens": 748,
+      "prompt_tokens": 4954,
+      "total_tokens": 5702
+    }
+  },
+  {
+    "journal": "dns.log",
+    "debut_ligne": 301,
+    "fin_ligne": 400,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Requêtes DNS standard (A et AAAA) et enregistrements de type TXT (_dmarc, selector1._domainkey) effectuées par plusieurs clients internes vers des services et domaines internes ou externes usuels.\",\n      \"indicateurs\": [\n        \"10.0.0.12\",\n        \"10.0.0.15\",\n        \"10.0.0.21\",\n        \"10.0.0.23\",\n        \"10.0.0.30\",\n        \"10.0.0.33\",\n        \"10.0.0.41\",\n        \"10.0.0.44\",\n        \"10.0.0.47\",\n        \"10.0.0.52\",\n        \"10.0.0.60\",\n        \"10.0.0.61\",\n        \"login.example.org\",\n        \"docs.example.com\",\n        \"time.example.net\",\n        \"cdn.example.com\",\n        \"api.example.com\",\n        \"mail.example.org\",\n        \"updates.example.net\",\n        \"intranet.corp.example\",\n        \"static.example.net\",\n        \"example.org\",\n        \"_dmarc.example.org\",\n        \"selector1._domainkey.example.org\"\n      ],\n      \"lignes\": [\n        301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314,\n        315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328,\n        329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342,\n        343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356,\n        357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370,\n        371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384,\n        385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398,\n        399, 400\n      ]\n    }\n  ],\n  \"incertitudes\": []\n}",
+    "json_valide": true,
+    "latence_s": 2.457,
+    "usage": {
+      "completion_tokens": 888,
+      "prompt_tokens": 4955,
+      "total_tokens": 5843
+    }
+  },
+  {
+    "journal": "dns.log",
+    "debut_ligne": 401,
+    "fin_ligne": 500,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Requêtes DNS standard (A, AAAA, TXT) effectuées par des clients internes pour des services et domaines de l'organisation (example.org, example.com, example.net, corp.example).\",\n      \"indicateurs\": [\n        \"10.0.0.12\",\n        \"10.0.0.15\",\n        \"10.0.0.21\",\n        \"10.0.0.23\",\n        \"10.0.0.30\",\n        \"10.0.0.33\",\n        \"10.0.0.41\",\n        \"10.0.0.44\",\n        \"10.0.0.47\",\n        \"10.0.0.52\",\n        \"10.0.0.60\",\n        \"10.0.0.61\"\n      ],\n      \"lignes\": [\n        401, 402, 403, 404, 405, 406, 407, 408, 409, 410,\n        411, 412, 413, 414, 415, 416, 417, 418, 419, 420,\n        421, 422, 423, 424, 425, 426, 427, 428, 429, 430,\n        431, 432, 433, 434, 435, 436, 437, 438, 439, 440,\n        441, 442, 443, 444, 445, 446, 447, 448, 449, 450,\n        451, 452, 453, 454, 455, 456, 457, 458, 459, 460,\n        461, 462, 463, 464, 465, 466, 467, 468, 469, 470,\n        471, 472, 473, 474, 475, 476, 477, 478, 479, 480,\n        481, 482, 483, 484, 485, 486, 487, 488, 489, 490,\n        491, 492, 493, 494, 495, 496, 497, 498, 499, 500\n      ]\n    }\n  ],\n  \"incertitudes\": []\n}",
+    "json_valide": true,
+    "latence_s": 2.566,
+    "usage": {
+      "completion_tokens": 780,
+      "prompt_tokens": 4951,
+      "total_tokens": 5731
+    }
+  },
+  {
+    "journal": "dns.log",
+    "debut_ligne": 501,
+    "fin_ligne": 600,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Requêtes DNS standard (A, AAAA, TXT) effectuées par des clients internes vers des domaines internes et externes usuels.\",\n      \"indicateurs\": [\n        \"cdn.example.com\",\n        \"login.example.org\",\n        \"example.org\",\n        \"updates.example.net\",\n        \"time.example.net\",\n        \"static.example.net\",\n        \"mail.example.org\",\n        \"docs.example.com\",\n        \"intranet.corp.example\",\n        \"api.example.com\",\n        \"selector1._domainkey.example.org\"\n      ],\n      \"lignes\": [\n        501, 502, 503, 504, 505, 506, 507, 508, 509, 510,\n        511, 512, 513, 514, 515, 516, 517, 518, 519, 520,\n        521, 522, 523, 524, 525, 526, 527, 528, 529, 530,\n        531, 532, 533, 534, 535, 536, 537, 538, 539, 540,\n        541, 542, 543, 544, 545, 546, 547, 548, 549, 550,\n        551, 552, 553, 554, 555, 556, 557, 558, 559, 560,\n        561, 562, 563, 564, 565, 566, 567, 568, 569, 570,\n        571, 572, 573, 574, 575, 576, 577, 578, 579, 580,\n        581, 582, 583, 584, 585, 586, 587, 588, 589, 590,\n        591, 592, 593, 594, 595, 596, 597, 598, 599, 600\n      ]\n    }\n  ],\n  \"incertitudes\": []\n}",
+    "json_valide": true,
+    "latence_s": 1.938,
+    "usage": {
+      "completion_tokens": 708,
+      "prompt_tokens": 4950,
+      "total_tokens": 5658
+    }
+  },
+  {
+    "journal": "dns.log",
+    "debut_ligne": 601,
+    "fin_ligne": 700,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Requêtes DNS standard (types A et AAAA) émanant de différents clients internes vers des domaines internes et externes usuels.\",\n      \"indicateurs\": [\n        \"10.0.0.60\",\n        \"10.0.0.12\",\n        \"10.0.0.15\",\n        \"10.0.0.61\",\n        \"10.0.0.44\",\n        \"10.0.0.30\",\n        \"10.0.0.23\",\n        \"10.0.0.52\",\n        \"10.0.0.47\",\n        \"10.0.0.33\",\n        \"10.0.0.41\",\n        \"10.0.0.21\"\n      ],\n      \"lignes\": [\n        601, 602, 603, 604, 605, 606, 607, 608, 609, 610,\n        611, 612, 613, 614, 615, 616, 617, 618, 619, 620,\n        621, 622, 623, 624, 625, 626, 627, 628, 629, 630,\n        631, 632, 633, 634, 635, 636, 637, 638, 639, 640,\n        641, 642, 643, 644, 645, 646, 647, 648, 649, 650,\n        651, 652, 653, 654, 655, 656, 657, 658, 659, 660,\n        661, 662, 663, 664, 665, 666, 667, 668, 669, 670,\n        671, 672, 673, 674, 675, 676, 677, 678, 679, 680,\n        681, 682, 683, 684, 685, 686, 687, 688, 689, 690,\n        691, 692, 693, 694, 695, 696, 697, 698, 699, 700\n      ]\n    }\n  ],\n  \"incertitudes\": []\n}",
+    "json_valide": true,
+    "latence_s": 2.07,
+    "usage": {
+      "completion_tokens": 762,
+      "prompt_tokens": 4946,
+      "total_tokens": 5708
+    }
+  },
+  {
+    "journal": "dns.log",
+    "debut_ligne": 701,
+    "fin_ligne": 800,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [\n    {\n      \"description\": \"Le client 10.0.0.47 émet de nombreuses requêtes DNS vers des sous-domaines hautement aléatoires et suspects associés au domaine de démonstration c2-demo.example.invalid, incluant des types A et TXT, ce qui correspond à une activité de type DNS tunneling ou Command and Control (C2).\",\n      \"gravite\": \"elevee\",\n      \"lignes\": [\n        723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736,\n        737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750,\n        751, 752, 754, 755, 756, 759, 760, 761, 762, 763, 764, 765, 766, 768,\n        769, 770, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783,\n        784, 785, 786, 787, 788, 789, 790, 791\n      ]\n    }\n  ],\n  \"iocs\": [\n    {\n      \"type\": \"domaine\",\n      \"valeur\": \"t.c2-demo.example.invalid\",\n      \"lignes\": [\n        723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736,\n        737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750,\n        751, 752, 754, 755, 756, 759, 760, 761, 762, 763, 764, 765, 766, 768,\n        769, 770, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783,\n        784, 785, 786, 787, 788, 789, 790, 791\n      ],\n      \"contexte\": \"Domaine racine utilisé pour des requêtes de sous-domaines aléatoires caractéristiques d'un trafic de tunnel DNS / C2.\"\n    },\n    {\n      \"type\": \"ip\",\n      \"valeur\": \"10.0.0.47\",\n      \"lignes\": [\n        701, 704, 712, 714, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732,\n        733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746,\n        747, 748, 749, 750, 751, 752, 754, 755, 756, 759, 760, 761, 762, 763,\n        764, 765, 766, 767, 768, 769, 770, 772, 773, 774, 775, 776, 777, 778,\n        779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, 790, 791\n      ],\n      \"contexte\": \"Adresse IP source à l'origine du volume massif de requêtes vers le domaine C2.\"\n    }\n  ],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Requêtes DNS standard vers des services internes ou externes courants (login, mail, static, time, updates, api, cdn, docs).\",\n      \"indicateurs\": [\n        \"login.example.org\",\n        \"mail.example.org\",\n        \"static.example.net\",\n        \"time.example.net\",\n        \"updates.example.net\",\n        \"example.org\",\n        \"api.example.com\",\n        \"cdn.example.com\",\n        \"docs.example.com\",\n        \"intranet.corp.example\"\n      ],\n      \"lignes\": [\n        701, 702, 703, 704, 705, 706, 707, 708, 709, 710, 711, 712, 713, 714,\n        715, 716, 717, 718, 719, 720, 721, 722, 753, 757, 758, 767, 771, 792,\n        793, 794, 795, 796, 797, 798, 799, 800\n      ]\n    }\n  ],\n  \"incertitudes\": []\n}",
+    "json_valide": true,
+    "latence_s": 8.667,
+    "usage": {
+      "completion_tokens": 1625,
+      "prompt_tokens": 7454,
+      "total_tokens": 9079
+    }
+  },
+  {
+    "journal": "dns.log",
+    "debut_ligne": 801,
+    "fin_ligne": 900,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Requêtes DNS standard (types A et AAAA) émanant de différentes adresses IP internes du réseau 10.0.0.0/24 vers des domaines internes et externes (ex: example.com, example.org, example.net, corp.example). Aucun comportement anormal ou malveillant caractérisé n'est observable dans ce lot.\",\n      \"indicateurs\": [\n        \"10.0.0.12\",\n        \"10.0.0.15\",\n        \"10.0.0.21\",\n        \"10.0.0.23\",\n        \"10.0.0.30\",\n        \"10.0.0.33\",\n        \"10.0.0.41\",\n        \"10.0.0.44\",\n        \"10.0.0.47\",\n        \"10.0.0.52\",\n        \"10.0.0.60\",\n        \"10.0.0.61\",\n        \"api.example.com\",\n        \"updates.example.net\",\n        \"example.org\",\n        \"cdn.example.com\",\n        \"mail.example.org\",\n        \"static.example.net\",\n        \"login.example.org\",\n        \"intranet.corp.example\",\n        \"time.example.net\",\n        \"docs.example.com\"\n      ],\n      \"lignes\": [\n        801, 802, 803, 804, 805, 806, 807, 808, 809, 810, \n        811, 812, 813, 814, 815, 816, 817, 818, 819, 820, \n        821, 822, 823, 824, 825, 826, 827, 828, 829, 830, \n        831, 832, 833, 834, 835, 836, 837, 838, 839, 840, \n        841, 842, 843, 844, 845, 846, 847, 848, 849, 850, \n        851, 852, 853, 854, 855, 856, 857, 858, 859, 860, \n        861, 862, 863, 864, 865, 866, 867, 868, 869, 870, \n        871, 872, 873, 874, 875, 876, 877, 878, 879, 880, \n        881, 882, 883, 884, 885, 886, 887, 888, 889, 890, \n        891, 892, 893, 894, 895, 896, 897, 898, 899, 900\n      ]\n    }\n  ],\n  \"incertitudes\": []\n}",
+    "json_valide": true,
+    "latence_s": 5.082,
+    "usage": {
+      "completion_tokens": 909,
+      "prompt_tokens": 4943,
+      "total_tokens": 5852
+    }
+  },
+  {
+    "journal": "dns.log",
+    "debut_ligne": 901,
+    "fin_ligne": 958,
+    "modele": "gemini-2.5-flash",
+    "reponse": "{\n  \"incidents\": [],\n  \"iocs\": [],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Requêtes DNS standard émanant de clients internes pour des services internes et externes courants (web, cdn, api, messagerie, intranet).\",\n      \"indicateurs\": [\n        \"10.0.0.15\",\n        \"10.0.0.21\",\n        \"10.0.0.23\",\n        \"10.0.0.30\",\n        \"10.0.0.33\",\n        \"10.0.0.41\",\n        \"10.0.0.44\",\n        \"10.0.0.47\",\n        \"10.0.0.52\",\n        \"10.0.0.60\",\n        \"10.0.0.61\",\n        \"static.example.net\",\n        \"cdn.example.com\",\n        \"api.example.com\",\n        \"login.example.org\",\n        \"updates.example.net\",\n        \"time.example.net\",\n        \"intranet.corp.example\",\n        \"docs.example.com\",\n        \"mail.example.org\"\n      ],\n      \"lignes\": [\n        901, 902, 903, 904, 905, 906, 907, 908, 909, 910,\n        911, 912, 913, 914, 915, 916, 917, 918, 919, 920,\n        921, 922, 923, 924, 925, 926, 927, 928, 929, 930,\n        931, 932, 933, 934, 935, 936, 937, 938, 939, 940,\n        941, 942, 943, 944, 945, 946, 947, 948, 949, 950,\n        951, 952, 953, 954, 955, 956, 957, 958\n      ]\n    }\n  ],\n  \"incertitudes\": []\n}",
+    "json_valide": true,
+    "latence_s": 3.397,
+    "usage": {
+      "completion_tokens": 621,
+      "prompt_tokens": 3063,
+      "total_tokens": 3684
+    }
+  }
+]

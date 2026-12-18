@@ -1,0 +1,37 @@
+question_id,type,modele,essai,temperature,reponse_attendue,reponse_obtenue,latence_s,tokens_entree,tokens_sortie,tokens_total,erreur
+t08,factuelle,gemini-2.5-flash,1,0.0,"La détection du système d'exploitation (-O) et la détection des versions des services (-sV), entre autres fonctions.","L'option `-A` (pour *Aggressive scan options*) de Nmap active un ensemble de fonctionnalités de détection et de scan avancées. Selon la documentation officielle de Nmap, elle active précisément les détections et options suivantes :
+
+1. **Détection de système d'exploitation (`-O`)** : Nmap envoie une série de paquets TCP et UDP aux ports ouverts et fermés pour analyser la pile TCP/IP de la cible et comparer ses réponses à une base de données de signatures afin d'identifier le système d'exploitation.
+2. **Détection de version (`-sV`)** : Nmap sonde les ports ouverts pour déterminer le service exact et le numéro de version qui y sont exécutés.
+3. **Scan de scripts (`-sC`)** : Nmap exécute un ensemble de scripts par défaut (issus de la NSE - *Nmap Scripting Engine*) classés dans la catégorie ""default"" pour collecter des informations supplémentaires (vulnérabilités potentielles, configurations, etc.).
+4. **Traçage de chemin (`--traceroute`)** : Nmap détermine le chemin réseau (les routeurs intermédiaires) menant à la cible depuis l'hôte source.
+
+*Note : L'utilisation de l'option `-A` peut également activer des fonctionnalités supplémentaires selon les versions et les cibles, mais ces quatre éléments constituent les détections principales et officiellement documentées.*",7.444,92,304,396,
+t08,factuelle,gemini-2.5-flash,2,0.0,"La détection du système d'exploitation (-O) et la détection des versions des services (-sV), entre autres fonctions.","L'option `-A` (pour *Aggressive scan options*) de Nmap active un ensemble de fonctionnalités de détection et de scan avancées. Selon la documentation officielle de Nmap, elle active précisément les détections et options suivantes :
+
+1. **La détection de l'OS (`-O`)** : Nmap envoie une série de paquets TCP et UDP pour analyser la pile TCP/IP de la cible et tenter d'identifier son système d'exploitation.
+2. **La détection de version (`-sV`)** : Nmap sonde les ports ouverts pour déterminer le service exact qui tourne et le numéro de version de l'application.
+3. **Le scan par scripts (`-sC`)** : Nmap exécute un ensemble de scripts par défaut (issus de la bibliothèque NSE - *Nmap Scripting Engine*) pour collecter des informations supplémentaires (vulnérabilités potentielles, configurations, etc.).
+4. **Le traçage des routes (`--traceroute`)** : Nmap détermine le chemin réseau emprunté pour atteindre chaque cible (les routeurs intermédiaires ou *hops*).",17.289,92,240,332,
+t08,factuelle,gemini-2.5-flash,3,0.0,"La détection du système d'exploitation (-O) et la détection des versions des services (-sV), entre autres fonctions.","L'option `-A` (agressive) de Nmap active un ensemble de fonctionnalités et de détections avancées. Selon la documentation officielle de Nmap, elle active précisément :
+
+1. **La détection d'OS (Operating System detection)** via l'option `-O`.
+2. **La détection de version des services (Version detection)** via l'option `-sV`.
+3. **Le scan par scripts (Script scanning)** via l'option `-sC` (qui exécute un ensemble de scripts par défaut adaptés aux ports découverts).
+4. **Le traçage des routes (Traceroute)** via l'option `--traceroute` (qui détermine le chemin réseau vers chaque hôte).
+
+*Note : L'utilisation de l'option -A peut être considérée comme agressive par les systèmes de détection d'intrusion (IDS) en raison du volume et de la nature des sondes envoyées.*",6.361,92,199,291,
+t08,factuelle,gemini-2.5-flash,4,0.0,"La détection du système d'exploitation (-O) et la détection des versions des services (-sV), entre autres fonctions.","L'option `-A` (pour *Aggressive scan options*) de Nmap active un ensemble de fonctionnalités de détection et de scan avancées. Selon la documentation officielle de Nmap, elle active précisément :
+
+1. **La détection de l'OS (`-O`)** : Nmap envoie une série de paquets TCP et UDP pour analyser la pile réseau de la cible et tenter d'identifier le système d'exploitation.
+2. **La détection de version (`-sV`)** : Nmap interroge les ports ouverts pour déterminer le service exact qui tourne et sa version logicielle.
+3. **Le scan par scripts (`-sC`)** : Nmap exécute un ensemble de scripts par défaut (issus du moteur NSE - *Nmap Scripting Engine*) pour détecter des vulnérabilités courantes, des configurations par défaut, etc.
+4. **Le traçage des routes (`--traceroute`)** : Nmap détermine le chemin réseau (les sauts) menant à la cible.",9.44,92,218,310,
+t08,factuelle,gemini-2.5-flash,5,0.0,"La détection du système d'exploitation (-O) et la détection des versions des services (-sV), entre autres fonctions.","L'option `-A` (agressive) de Nmap active un ensemble de fonctionnalités de détection et d'analyse avancées. Selon la documentation officielle de Nmap, les détections et options principales activées sont :
+
+1. **La détection de l'OS (Operating System detection `-O`)** : Nmap envoie une série de paquets TCP et UDP aux ports ouverts et fermés pour analyser les réponses et dresser un profil du système d'exploitation distant (via la technique de *TCP/IP stack fingerprinting*).
+2. **La détection de version des services (`-sV`)** : Nmap sonde les ports ouverts pour déterminer le nom de l'application et la version exacte du service qui y écoute.
+3. **Le scan par scripts (`-sC`)** : Nmap exécute un ensemble de scripts par défaut de la bibliothèque NSE (*Nmap Scripting Engine*) pour collecter des informations supplémentaires (vulnérabilités courantes, configurations par défaut, etc.).
+4. **Le traçage des routes (`--traceroute`)** : Nmap détermine le chemin réseau (les routeurs intermédiaires) emprunté pour atteindre la cible depuis la machine hôte.
+
+*Note : L'option `-A` active également les optimisations de timing agressives (équivalent à `-T4`), mais les éléments énumérés ci-dessus constituent les détections principales.*",10.18,92,302,394,

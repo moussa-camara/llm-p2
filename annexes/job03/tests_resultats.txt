@@ -1,0 +1,11 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.2, pytest-9.2.0, pluggy-1.7.0 -- /home/moussa/llm-p2/annexes/job03/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/moussa/llm-p2/annexes/job03
+collecting ... collected 3 items
+
+test_api_notes.py::test_idor_interdit_acces_note_autre_utilisateur PASSED [ 33%]
+test_api_notes.py::test_injection_sql_ne_retourne_pas_toutes_les_notes PASSED [ 66%]
+test_api_notes.py::test_mass_assignment_ne_permet_pas_de_modifier_le_role PASSED [100%]
+
+============================== 3 passed in 0.49s ===============================

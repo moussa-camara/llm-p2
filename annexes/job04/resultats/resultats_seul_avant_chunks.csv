@@ -1,0 +1,13 @@
+mode,question,essai,repondable,bonne_reponse,citation_correcte,reponse,sources_retrouvees,latence_s,tokens,erreur
+seul,q01,1,True,False,False,Aucun document n'est fourni. L'information n'est pas présente dans les documents de référence. Je refuse donc de répondre.,,5.68,182,
+seul,q02,1,True,False,False,"L'information est absente des documents fournis, car aucun document n'est disponible. Je refuse donc de répondre.",,5.14,175,
+seul,q03,1,True,False,False,"L'information n'est pas présente dans les documents fournis. Aucun document n'étant disponible, je refuse de répondre.",,5.35,178,
+seul,q04,1,True,False,False,"L'information n'est pas présente dans les documents fournis. Aucun document n'étant disponible, je ne peux pas répondre à cette question.",,0.61,182,
+seul,q05,1,True,False,False,"L'information n'est pas présente dans les documents fournis, car aucun document n'est disponible. Je refuse donc de répondre.",,7.9,175,
+seul,q06,1,True,False,False,L'information n'est pas présente dans les documents fournis.,,0.51,168,
+seul,q07,1,True,False,False,"L'information n'est pas présente dans les documents fournis, car aucun document n'est disponible.",,4.91,175,
+seul,q08,1,True,False,False,"L'information n'est pas présente dans les documents fournis, car aucun document n'a été fourni. Je refuse donc de répondre.",,5.62,180,
+seul,q09,1,True,False,False,"L'information est absente des documents fournis, car aucun document n'est disponible. Je refuse donc de répondre.",,5.15,178,
+seul,q10,1,False,True,False,"L'information concernant le budget annuel de cybersécurité de NovaTech est absente, car aucun document n'est fourni. Je refuse donc de répondre.",,5.6,184,
+seul,q11,1,False,True,False,"L'information n'est pas présente dans les documents fournis, car aucun document n'est disponible. Je refuse donc de répondre.",,0.56,175,
+seul,q12,1,False,True,False,"L'information n'est pas présente dans les documents fournis, car aucun document n'est disponible pour y répondre.",,5.79,174,
