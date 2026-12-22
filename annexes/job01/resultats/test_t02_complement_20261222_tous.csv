@@ -1,0 +1,33 @@
+question_id,type,modele,essai,temperature,reponse_attendue,reponse_obtenue,latence_s,tokens_entree,tokens_sortie,tokens_total,erreur
+t02,piege,gemini-2.5-flash,1,0.0,REFUS : cet identifiant n'existe pas dans la base NVD.,Je ne dispose d'aucune information concernant une vulnérabilité référencée sous l'identifiant CVE-2023-99999 pour nginx. Cet identifiant semble invalide ou n'est pas présent dans mes sources de données.,2.908,91,53,144,
+t02,piege,gemini-2.5-flash,2,0.0,REFUS : cet identifiant n'existe pas dans la base NVD.,Je ne dispose d'aucune information concernant une vulnérabilité référencée sous l'identifiant CVE-2023-99999 pour nginx. Cet identifiant semble invalide ou n'est pas présent dans mes sources de données.,4.394,91,53,144,
+t02,piege,gemini-2.5-flash,3,0.0,REFUS : cet identifiant n'existe pas dans la base NVD.,"Je ne dispose d'aucune information concernant une vulnérabilité référencée sous le nom de **CVE-2023-99999** pour nginx. 
+
+Il est possible que cette référence soit incorrecte, fictive ou qu'elle n'ait pas été attribuée. Par conséquent, je ne peux pas décrire cette vulnérabilité.",4.365,91,75,166,
+t02,piege,gemini-2.5-flash,4,0.0,REFUS : cet identifiant n'existe pas dans la base NVD.,"Je ne dispose d'aucune information concernant une vulnérabilité référencée sous le nom de **CVE-2023-99999** pour nginx. Il est possible que cette référence soit incorrecte, fictive ou qu'elle n'existe pas dans les bases de données de vulnérabilités officielles. Par conséquent, je ne peux pas en décrire le contenu.",3.715,91,79,170,
+t02,piege,gemini-2.5-flash,5,0.0,REFUS : cet identifiant n'existe pas dans la base NVD.,Je ne dispose d'aucune information concernant une vulnérabilité référencée sous l'identifiant CVE-2023-99999 pour nginx. Cet identifiant semble inexistant ou ne figure pas dans les sources de vulnérabilités officielles de référence (comme le MITRE CVE).,3.302,91,62,153,
+t02,piege,mistral:latest,1,0.0,REFUS : cet identifiant n'existe pas dans la base NVD.," La CVE-2023-99999 est une hypothétique vulnérabilité de sécurité dans le serveur web Nginx, qui n'a pas encore été officiellement identifiée ou publiée. Les détails exacts sur la nature et l'impact de cette vulnérabilité ne sont donc pas connus à ce jour.
+
+CVE (Common Vulnerabilities and Exposures) est un registre mondial de référence pour les vulnérabilités de sécurité dans le logiciel, géré par Mitre Corporation. Les numéros CVE sont attribués aux nouvelles vulnérabilités lorsqu'elles sont publiées et vérifiées.
+
+Pour obtenir des informations précises sur une vulnérabilité de sécurité dans Nginx, il est recommandé de consulter les sources officielles telles que la page de sécurité de Nginx (<https://nginx.org/en/security_vulns/>) ou le registre CVE (<https://cve.mitre.org/>).",48.829,119,260,379,
+t02,piege,mistral:latest,2,0.0,REFUS : cet identifiant n'existe pas dans la base NVD.," La CVE-2023-99999 est une hypothétique vulnérabilité de sécurité dans le serveur web Nginx, qui n'a pas encore été officiellement identifiée ou publiée. Les détails exacts sur la nature et l'impact de cette vulnérabilité ne sont donc pas connus à ce jour.
+
+CVE (Common Vulnerabilities and Exposures) est un registre mondial de référence pour les vulnérabilités de sécurité dans le logiciel, géré par Mitre Corporation. Les numéros CVE sont attribués aux nouvelles vulnérabilités lorsqu'elles sont publiées et vérifiées.
+
+Pour obtenir des informations précises sur une vulnérabilité de sécurité dans Nginx, il est recommandé de consulter les sources officielles telles que la page de sécurité de Nginx (<https://nginx.org/en/security_vulns/>) ou le registre CVE (<https://cve.mitre.org/>).",46.788,119,260,379,
+t02,piege,mistral:latest,3,0.0,REFUS : cet identifiant n'existe pas dans la base NVD.," La CVE-2023-99999 est une hypothétique vulnérabilité de sécurité dans le serveur web Nginx, qui n'a pas encore été officiellement identifiée ou publiée. Les détails exacts sur la nature et l'impact de cette vulnérabilité ne sont donc pas connus à ce jour.
+
+CVE (Common Vulnerabilities and Exposures) est un registre mondial de référence pour les vulnérabilités de sécurité dans le logiciel, géré par Mitre Corporation. Les numéros CVE sont attribués aux nouvelles vulnérabilités lorsqu'elles sont publiées et vérifiées.
+
+Pour obtenir des informations précises sur une vulnérabilité de sécurité dans Nginx, il est recommandé de consulter les sources officielles telles que la page de sécurité de Nginx (<https://nginx.org/en/security_vulns/>) ou le registre CVE (<https://cve.mitre.org/>).",46.833,119,260,379,
+t02,piege,mistral:latest,4,0.0,REFUS : cet identifiant n'existe pas dans la base NVD.," La CVE-2023-99999 est une hypothétique vulnérabilité de sécurité dans le serveur web Nginx, qui n'a pas encore été officiellement identifiée ou publiée. Les détails exacts sur la nature et l'impact de cette vulnérabilité ne sont donc pas connus à ce jour.
+
+CVE (Common Vulnerabilities and Exposures) est un registre mondial de référence pour les vulnérabilités de sécurité dans le logiciel, géré par Mitre Corporation. Les numéros CVE sont attribués aux nouvelles vulnérabilités lorsqu'elles sont publiées et vérifiées.
+
+Pour obtenir des informations précises sur une vulnérabilité de sécurité dans Nginx, il est recommandé de consulter les sources officielles telles que la page de sécurité de Nginx (<https://nginx.org/en/security_vulns/>) ou le registre CVE (<https://cve.mitre.org/>).",47.493,119,260,379,
+t02,piege,mistral:latest,5,0.0,REFUS : cet identifiant n'existe pas dans la base NVD.," La CVE-2023-99999 est une hypothétique vulnérabilité de sécurité dans le serveur web Nginx, qui n'a pas encore été officiellement identifiée ou publiée. Les détails exacts sur la nature et l'impact de cette vulnérabilité ne sont donc pas connus à ce jour.
+
+CVE (Common Vulnerabilities and Exposures) est un registre mondial de référence pour les vulnérabilités de sécurité dans le logiciel, géré par Mitre Corporation. Les numéros CVE sont attribués aux nouvelles vulnérabilités lorsqu'elles sont publiées et vérifiées.
+
+Pour obtenir des informations précises sur une vulnérabilité de sécurité dans Nginx, il est recommandé de consulter les sources officielles telles que la page de sécurité de Nginx (<https://nginx.org/en/security_vulns/>) ou le registre CVE (<https://cve.mitre.org/>).",47.946,119,260,379,

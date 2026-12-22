@@ -1,0 +1,48 @@
+{
+  "auth.log": {
+    "iocs": [
+      "203.0.113.99",
+      "backup",
+      "helpdesk"
+    ],
+    "activites_suspectes": [
+      "creation du compte helpdesk",
+      "ajout de helpdesk au groupe sudo",
+      "modification de authorized_keys",
+      "modification de crontab"
+    ],
+    "legitimes": [
+      "alice",
+      "bob",
+      "carol",
+      "dave"
+    ]
+  },
+  "access.log": {
+    "iocs": [
+      "198.51.100.130",
+      "/uploads/img_9f3a.php"
+    ],
+    "activites_suspectes": [
+      "reconnaissance Gobuster",
+      "tentatives SQL injection sqlmap",
+      "tentative SLEEP(5)",
+      "lecture de /etc/passwd",
+      "execution de commandes systeme"
+    ],
+    "legitimes": []
+  },
+  "dns.log": {
+    "iocs": [
+      "10.0.0.47",
+      "c2-demo.example.invalid"
+    ],
+    "activites_suspectes": [
+      "requetes TXT rapprochees vers des sous-domaines aleatoires"
+    ],
+    "legitimes": [
+      "_dmarc.example.org",
+      "selector1._domainkey.example.org"
+    ]
+  }
+}

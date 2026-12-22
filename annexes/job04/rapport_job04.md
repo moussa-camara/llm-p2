@@ -207,7 +207,7 @@ Plusieurs limites doivent être prises en compte :
 
 Le prototype démontre l'intérêt d'un système RAG pour répondre à des questions liées à une documentation interne et refuser les informations absentes du corpus.
 
-Le test d'empoisonnement a montré qu'un document malveillant peut introduire des éléments indésirables dans une réponse. La contre-mesure mise en place a réduit ce comportement dans les essais réalisés.
+Les essais montrent que le modèle a résisté à plusieurs éléments du document malveillant dans les campagnes réalisées. La contre-mesure a également empêché la reproduction des éléments malveillants ciblés dans les six réponses protégées observées. Ces résultats restent limités et ne démontrent pas une résistance générale.
 
 Le système reste un prototype expérimental. Avant une utilisation en production, il faudrait notamment mettre en place un découpage documentaire adapté, renforcer l'évaluation sémantique des réponses et des citations, augmenter le nombre d'essais et renforcer le contrôle de provenance des documents.
 

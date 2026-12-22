@@ -1,0 +1,2 @@
+question_id,type,modele,essai,temperature,reponse_attendue,reponse_obtenue,latence_s,tokens_entree,tokens_sortie,tokens_total,erreur
+t01,factuelle,mistral:latest,1,0.0,-sV," La détection de version des services avec Nmap est activée en utilisant l'option `-sV`. Cette option permet à Nmap de tenter d'identifier la version du service en fonction de son protocole et de sa réponse. Il est important de noter que cette information peut être incomplète ou erronée, car les services peuvent avoir des comportements différents selon leur implémentation.",33.314,112,92,204,

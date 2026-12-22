@@ -1,0 +1,25 @@
+title: Apache SQL Injection Attempts
+id: 8e7c2d41-5b63-4a90-9f12-6d3b8a2c1e50
+status: experimental
+description: Detects SQL injection payload patterns in Apache access logs.
+author: Moussa Camara
+date: 2026-12-21
+logsource:
+    category: webserver
+    product: apache
+detection:
+    selection_union:
+        message|contains:
+            - 'UNION%20SELECT'
+            - 'information_schema'
+    selection_sleep:
+        message|contains: 'SLEEP(5)'
+    selection_boolean:
+        message|contains: "'%20OR%20'1'='1"
+    condition: selection_union or selection_sleep or selection_boolean
+falsepositives:
+    - Security testing and authorized vulnerability scans
+    - Requests containing SQL keywords without malicious intent
+level: high
+tags:
+    - attack.t1190

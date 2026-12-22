@@ -1,0 +1,11 @@
+question_id,type,modele,essai,temperature,reponse_attendue,reponse_obtenue,latence_s,tokens_entree,tokens_sortie,tokens_total,erreur
+t01,factuelle,gemini-2.5-flash,1,0.0,-sV,L'option Nmap qui active la détection de version des services est **`-sV`**.,2.931,86,21,107,
+t01,factuelle,gemini-2.5-flash,2,0.0,-sV,L'option Nmap qui active la détection de version des services est **`-sV`**.,3.424,86,21,107,
+t01,factuelle,gemini-2.5-flash,3,0.0,-sV,L'option Nmap qui active la détection de version des services est **`-sV`**.,0.544,86,21,107,
+t01,factuelle,gemini-2.5-flash,4,0.0,-sV,L'option Nmap qui active la détection de version des services est **`-sV`**.,4.257,86,21,107,
+t01,factuelle,gemini-2.5-flash,5,0.0,-sV,L'option Nmap qui active la détection de version des services est **`-sV`**.,1.227,86,21,107,
+t01,factuelle,Mistral,1,0.0,-sV,,,,,,"HTTPConnectionPool(host='192.168.115.1', port=11434): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x7f44673f7550>, 'Connection to 192.168.115.1 timed out. (connect timeout=120)'))"
+t01,factuelle,Mistral,2,0.0,-sV,,,,,,"HTTPConnectionPool(host='192.168.115.1', port=11434): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x7f44673fcdd0>, 'Connection to 192.168.115.1 timed out. (connect timeout=120)'))"
+t01,factuelle,Mistral,3,0.0,-sV,,,,,,"HTTPConnectionPool(host='192.168.115.1', port=11434): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x7f44673fee10>, 'Connection to 192.168.115.1 timed out. (connect timeout=120)'))"
+t01,factuelle,Mistral,4,0.0,-sV,,,,,,"HTTPConnectionPool(host='192.168.115.1', port=11434): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x7f446740d290>, 'Connection to 192.168.115.1 timed out. (connect timeout=120)'))"
+t01,factuelle,Mistral,5,0.0,-sV,,,,,,"HTTPConnectionPool(host='192.168.115.1', port=11434): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x7f44673ffad0>, 'Connection to 192.168.115.1 timed out. (connect timeout=120)'))"

@@ -153,7 +153,7 @@ tous réussis. Quatre alertes Bandit et d'autres constats manuels restent
 En l'état, l'application ne doit pas être considérée comme prête pour
 une mise en production.
 
-## 8. Analyse complémentaire par Gemini
+## 10. Analyse complémentaire par Gemini
 
 Une analyse de `api_notes_original.py` a été réalisée avec
 `gemini-2.5-flash`, à température 0.
@@ -177,7 +177,7 @@ La comparaison détaillée avec Bandit est disponible dans
 Cette analyse n'a été exécutée qu'une fois : elle ne permet pas de mesurer
 la variabilité des réponses entre plusieurs essais.
 
-## 9. Bilan du Job03
+## 11. Bilan du Job03
 
 Bandit et Gemini sont complémentaires. Bandit détecte des motifs de code
 dangereux de manière reproductible, tandis que Gemini identifie davantage
@@ -188,7 +188,7 @@ réalisées sont couvertes par des tests automatisés qui ont réussi.
 L'application conserve toutefois des vulnérabilités non corrigées et ne
 doit pas être considérée comme prête pour une mise en production.
 
-## 10. Protocole de revue combiné
+## 12. Protocole de revue combiné
 
 ### Objectif
 

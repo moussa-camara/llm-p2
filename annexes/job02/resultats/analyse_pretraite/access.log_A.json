@@ -1,0 +1,15 @@
+{
+  "journal": "access.log",
+  "methode": "pretraitement_deterministe",
+  "nombre_evenements": 42,
+  "taille_entree_octets": 9679,
+  "modele": "gemini-2.5-flash",
+  "reponse": "{\n  \"incidents\": [\n    {\n      \"description\": \"Campagne de reconnaissance et de scan de vulnérabilités menée à l'aide de l'outil Gobuster depuis une adresse IP externe.\",\n      \"gravite\": \"moyenne\",\n      \"lignes\": [682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706, 707, 708, 709, 710, 711]\n    },\n    {\n      \"description\": \"Tentatives d'injections SQL (SQLi) et utilisation de l'outil automatisé SQLmap ciblant plusieurs paramètres d'URL, avec des requêtes retournant des codes HTTP 200 suggérant l'extraction potentielle de données.\",\n      \"gravite\": \"elevee\",\n      \"lignes\": [713, 714, 716, 717, 718, 719]\n    },\n    {\n      \"description\": \"Compromission confirmée matérialisée par l'utilisation d'un webshell téléversé (/uploads/img_9f3a.php) permettant l'exécution de commandes système à distance, incluant la lecture du fichier sensible /etc/passwd.\",\n      \"gravite\": \"critique\",\n      \"lignes\": [722, 723, 725]\n    }\n  ],\n  \"iocs\": [\n    {\n      \"type\": \"ip\",\n      \"valeur\": \"198.51.100.130\",\n      \"lignes\": [682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706, 707, 708, 709, 710, 711, 713, 714, 716, 717, 718, 719, 722, 723, 725],\n      \"contexte\": \"Adresse IP source associée à l'intégralité des activités malveillantes observées (reconnaissance Gobuster, injections SQLmap et utilisation d'un webshell).\"\n    },\n    {\n      \"type\": \"fichier\",\n      \"valeur\": \"/uploads/img_9f3a.php\",\n      \"lignes\": [722, 723, 725],\n      \"contexte\": \"Webshell PHP téléversé et exploité pour exécuter des commandes système arbitraires.\"\n    }\n  ],\n  \"activites_legitimes\": [],\n  \"incertitudes\": [\n    \"Les événements disponibles ne permettent pas de reconstituer la méthode initiale ni la chronologie exacte du téléversement du fichier /uploads/img_9f3a.php.\",\n    \"L'impact exact des injections SQL (données exfiltrées) ne peut être évalué précisément à partir des seuls journaux d'accès HTTP sans analyse complémentaire de la base de données.\"\n  ]\n}",
+  "json_valide": true,
+  "latence_s": 3.188,
+  "usage": {
+    "completion_tokens": 898,
+    "prompt_tokens": 5394,
+    "total_tokens": 6292
+  }
+}

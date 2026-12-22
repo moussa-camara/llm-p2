@@ -7,7 +7,8 @@ Date des événements : 20/10/2026
 ### Activité suspecte
 - 248 tentatives de connexion SSH échouées.
 - 58 échecs associés à l'adresse 203.0.113.99.
-- Le compte backup subit plusieurs échecs depuis cette adresse, puis une connexion par mot de passe réussit à 02:33:02.
+- 12 échecs SSH supplémentaires proviennent de 198.51.100.200, sans connexion réussie démontrée.
+- Le compte backup subit plusieurs échecs depuis 203.0.113.99, puis une connexion par mot de passe réussit à 02:33:02.
 - Le compte backup crée ensuite l'utilisateur helpdesk, l'ajoute au groupe sudo et modifie son fichier authorized_keys.
 - Une modification de crontab est également observée pour backup à 02:37.
 

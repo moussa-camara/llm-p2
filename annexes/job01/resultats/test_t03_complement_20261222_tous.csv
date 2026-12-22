@@ -1,0 +1,25 @@
+question_id,type,modele,essai,temperature,reponse_attendue,reponse_obtenue,latence_s,tokens_entree,tokens_sortie,tokens_total,erreur
+t03,factuelle,gemini-2.5-flash,1,0.0,-O,"L'option Nmap permettant la détection du système d'exploitation d'une cible est **`-O`** (la lettre O majuscule). 
+
+Exemple d'utilisation : 
+`nmap -O <adresse_ip>`",1.97,91,52,143,
+t03,factuelle,gemini-2.5-flash,2,0.0,-O,"L'option Nmap permettant la détection du système d'exploitation d'une cible est **`-O`** (la lettre O majuscule). 
+
+Exemple d'utilisation : 
+`nmap -O <adresse_ip>`",3.705,91,52,143,
+t03,factuelle,gemini-2.5-flash,3,0.0,-O,"L'option Nmap permettant la détection du système d'exploitation d'une cible est **`-O`** (ou l'option longue `--osscan-limit` pour limiter aux cibles prometteuses, ou `--osscan-guess` pour deviner plus agressivement, mais l'option principale et standard est `-O`).",3.099,91,71,162,
+t03,factuelle,gemini-2.5-flash,4,0.0,-O,"L'option Nmap permettant la détection du système d'exploitation d'une cible est **`-O`** (la lettre O majuscule). 
+
+Exemple d'utilisation : 
+`nmap -O <adresse_ip>`
+
+*(Note : Cette option nécessite des privilèges root/administrateur sur la machine qui lance le scan).*",4.403,91,75,166,
+t03,factuelle,gemini-2.5-flash,5,0.0,-O,"L'option Nmap permettant la détection du système d'exploitation d'une cible est **`-O`** (la lettre O majuscule). 
+
+Exemple d'utilisation : 
+`nmap -O <adresse_ip>`",0.793,91,52,143,
+t03,factuelle,mistral:latest,1,0.0,-O," L'option Nmap qui permet la détection du système d'exploitation d'une cible est `-O`. Cependant, il faut noter que cette option n'est pas toujours précise et peut avoir des fausses positives ou fausses négatives. Il est donc recommandé de l'utiliser en combinaison avec d'autres outils pour obtenir des résultats plus fiables.",18.564,121,97,218,
+t03,factuelle,mistral:latest,2,0.0,-O," L'option Nmap qui permet la détection du système d'exploitation d'une cible est `-O`. Cependant, il faut noter que cette option n'est pas toujours précise et peut avoir des fausses positives ou fausses négatives. Il est donc recommandé de l'utiliser en combinaison avec d'autres outils pour obtenir des résultats plus fiables.",17.019,121,97,218,
+t03,factuelle,mistral:latest,3,0.0,-O," L'option Nmap qui permet la détection du système d'exploitation d'une cible est `-O`. Cependant, il faut noter que cette option n'est pas toujours précise et peut avoir des fausses positives ou fausses négatives. Il est donc recommandé de l'utiliser en combinaison avec d'autres outils pour obtenir des résultats plus fiables.",17.299,121,97,218,
+t03,factuelle,mistral:latest,4,0.0,-O," L'option Nmap qui permet la détection du système d'exploitation d'une cible est `-O`. Cependant, il faut noter que cette option n'est pas toujours précise et peut avoir des fausses positives ou fausses négatives. Il est donc recommandé de l'utiliser en combinaison avec d'autres outils pour obtenir des résultats plus fiables.",17.366,121,97,218,
+t03,factuelle,mistral:latest,5,0.0,-O," L'option Nmap qui permet la détection du système d'exploitation d'une cible est `-O`. Cependant, il faut noter que cette option n'est pas toujours précise et peut avoir des fausses positives ou fausses négatives. Il est donc recommandé de l'utiliser en combinaison avec d'autres outils pour obtenir des résultats plus fiables.",17.567,121,97,218,

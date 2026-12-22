@@ -86,6 +86,7 @@ Commande utilisée :
 
 ```bash
 python3 annexes/job02/scripts/pretraiter_logs.py
+```
 
 ## 9. Version 2 : regroupement des échecs SSH
 
@@ -161,3 +162,60 @@ Résultats :
 
 La règle passe le contrôle syntaxique et sémantique de Sigma. Ce contrôle ne constitue pas un test de détection sur un SIEM réel.
 
+
+## 12. Règle Sigma Apache : tentatives d'injection SQL
+
+Une deuxième règle Sigma a été créée dans `regles/apache_sqli.yml`.
+
+Elle recherche plusieurs motifs suspects dans le journal Apache `access.log` :
+- Les expressions `UNION SELECT`.
+- Les références à `information_schema`.
+- Les tentatives utilisant `SLEEP(5)`.
+- Certaines formes d'injection booléenne.
+
+### Validation de la règle
+
+Commande exécutée :
+
+`sigma check annexes/job02/regles/apache_sqli.yml`
+
+Résultats :
+- 0 erreur.
+- 0 erreur de condition.
+- 0 anomalie de validation.
+
+### Test sur les événements Apache prétraités
+
+Les 42 événements prétraités ont été convertis temporairement au format JSONL.
+Le champ `contenu_original` a été transmis à Sigma sous le nom `message`.
+
+Commande exécutée :
+
+```bash
+sigma match \
+  --events /tmp/access_sqli_events.jsonl \
+  --format jsonl \
+  --product apache \
+  --category webserver \
+  annexes/job02/regles/apache_sqli.yml
+```
+
+Résultats :
+- 42 événements examinés.
+- 7 correspondances Sigma.
+- 5 lignes sources distinctes : 714, 716, 717, 718 et 719.
+- 2 correspondances supplémentaires dues au chevauchement des catégories `outil_sqlmap` et `tentative_sqli` aux lignes 717 et 718.
+
+La tentative d'injection booléenne de la ligne 714 est détectée après correction du motif dans la règle.
+
+Le test a affiché un avertissement concernant l'absence de champ d'horodatage dans les événements JSONL. La règle étant une détection simple et non une règle de corrélation temporelle, cet avertissement n'empêche pas les correspondances observées.
+
+Cette détection identifie des motifs suspects. Elle ne prouve pas à elle seule qu'une injection SQL a réussi ni que des données ont été extraites.
+
+### Vérification des faux positifs
+
+Les 5 lignes sources correspondant aux 7 détections ont été examinées.
+Elles contiennent toutes des motifs d'injection SQL associés à sqlmap.
+Aucun faux positif n'a été identifié parmi ces correspondances.
+
+Cette vérification porte uniquement sur les événements testés et ne garantit pas l'absence de faux positifs sur d'autres journaux.

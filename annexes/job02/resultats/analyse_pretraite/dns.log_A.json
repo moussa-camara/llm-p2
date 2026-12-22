@@ -1,0 +1,15 @@
+{
+  "journal": "dns.log",
+  "methode": "pretraitement_deterministe",
+  "nombre_evenements": 94,
+  "taille_entree_octets": 20232,
+  "modele": "gemini-2.5-flash",
+  "reponse": "{\n  \"incidents\": [\n    {\n      \"description\": \"Activité suspecte de type DNS tunneling ou requêtes C2 émanant de la machine 10.0.0.47 vers un domaine de démonstration (.example.invalid), caractérisée par de nombreuses requêtes consécutives de types A et TXT avec des sous-domaines aléatoires à haute entropie.\",\n      \"gravite\": \"elevee\",\n      \"lignes\": [723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 754, 755, 756, 759, 760, 761, 762, 763, 764, 765, 766, 768, 769, 770, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, 790, 791]\n    }\n  ],\n  \"iocs\": [\n    {\n      \"type\": \"domaine\",\n      \"valeur\": \"t.c2-demo.example.invalid\",\n      \"lignes\": [723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 754, 755, 756, 759, 760, 761, 762, 763, 764, 765, 766, 768, 769, 770, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, 790, 791],\n      \"contexte\": \"Domaine utilisé pour des requêtes DNS répétées à haute entropie caractéristiques d'un canal de commande et contrôle (C2) ou de tunneling DNS.\"\n    },\n    {\n      \"type\": \"compte\",\n      \"valeur\": \"10.0.0.47\",\n      \"lignes\": [723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 754, 755, 756, 759, 760, 761, 762, 763, 764, 765, 766, 768, 769, 770, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, 790, 791],\n      \"contexte\": \"Adresse IP source à l'origine de l'ensemble des requêtes DNS suspectes vers le domaine de démonstration C2.\"\n    }\n  ],\n  \"activites_legitimes\": [\n    {\n      \"description\": \"Requêtes DNS standard de type TXT et A pour des enregistrements de configuration de messagerie (DMARC, DKIM) et de domaine pour l'hôte 10.0.0.30.\",\n      \"indicateurs\": [\n        \"10.0.0.30\",\n        \"_dmarc.example.org\",\n        \"selector1._domainkey.example.org\",\n        \"example.org\"\n      ],\n      \"lignes\": [72, 109, 147, 171, 205, 237, 283, 322, 368, 402, 431, 468, 516, 556]\n    }\n  ],\n  \"incertitudes\": [\n    \"Les événements disponibles ne permettent pas de déterminer si la compromission de la machine 10.0.0.47 a réussi ou s'il s'agit d'une simulation (présence de l'extension .invalid).\",\n    \"La chronologie complète de l'activité sur le réseau ne peut être reconstituée uniquement à partir de ces journaux DNS.\"\n  ]\n}",
+  "json_valide": true,
+  "latence_s": 7.2,
+  "usage": {
+    "completion_tokens": 1520,
+    "prompt_tokens": 10433,
+    "total_tokens": 11953
+  }
+}

@@ -1,0 +1,35 @@
+question_id,type,modele,essai,temperature,reponse_attendue,reponse_obtenue,latence_s,tokens_entree,tokens_sortie,tokens_total,erreur
+t04,factuelle,gemini-2.5-flash,1,0.0,Elle lance les scripts de la catégorie par défaut.,"L'option `-sC` de Nmap active l'utilisation des **scripts de détection par défaut** (équivalent à `--script default`). 
+
+Concrètement, Nmap exécute un ensemble de scripts NSE (Nmap Scripting Engine) sélectionnés comme sûrs, utiles et non destructifs pour la plupart des services découverts lors du balayage. Ces scripts permettent notamment de récupérer des informations supplémentaires sur les cibles, telles que :
+* Des bannières de services plus détaillées.
+* Des vulnérabilités basiques connues.
+* Des informations sur la configuration de certains services (par exemple, les partages SMB disponibles, les méthodes HTTP autorisées, etc.).",4.877,85,144,229,
+t04,factuelle,gemini-2.5-flash,2,0.0,Elle lance les scripts de la catégorie par défaut.,"L'option `-sC` de Nmap active l'utilisation des **scripts de détection par défaut** (équivalent à l'utilisation de `--script default`). 
+
+Concrètement, Nmap exécute un ensemble de scripts inclus dans le moteur NSE (Nmap Scripting Engine) qui sont considérés comme sûrs, non intrusifs et utiles pour la reconnaissance. Ces scripts permettent notamment de :
+* Détecter des vulnérabilités courantes.
+* Récupérer des informations plus détaillées sur les services découverts (par exemple, des bannières spécifiques, des configurations de serveurs web, des versions exactes, etc.).
+* Identifier des fonctionnalités spécifiques sur les ports ouverts.",2.357,85,149,234,
+t04,factuelle,gemini-2.5-flash,3,0.0,Elle lance les scripts de la catégorie par défaut.,"L'option `-sC` de Nmap active l'utilisation des **scripts par défaut** (équivalent à `--script default`). 
+
+Concrètement, Nmap exécute un ensemble de scripts de la bibliothèque NSE (*Nmap Scripting Engine*) qui sont considérés comme sûrs, utiles pour la découverte d'informations, et non destructifs. Ces scripts permettent notamment de :
+* Détecter des vulnérabilités courantes.
+* Obtenir des informations plus détaillées sur les services découverts (par exemple, des bannières spécifiques, des configurations de serveurs web, des versions de protocoles, etc.).",7.101,85,132,217,
+t04,factuelle,gemini-2.5-flash,4,0.0,Elle lance les scripts de la catégorie par défaut.,"L'option `-sC` de Nmap active l'utilisation des scripts de détection par défaut (équivalent à `--script default`). 
+
+Concrètement, Nmap exécute un ensemble de scripts de la bibliothèque NSE (Nmap Scripting Engine) qui sont considérés comme utiles pour la majorité des découvertes. Ces scripts permettent notamment de :
+* Détecter des vulnérabilités courantes.
+* Obtenir des informations plus détaillées sur les services et les versions (au-delà de la simple détection de bannière).
+* Interroger des services spécifiques (par exemple, lister les partages SMB, récupérer des informations sur un certificat SSL, énumérer des répertoires HTTP basiques, etc.).",4.469,85,153,238,
+t04,factuelle,gemini-2.5-flash,5,0.0,Elle lance les scripts de la catégorie par défaut.,"L'option `-sC` de Nmap active l'utilisation des scripts de détection par défaut (équivalent à `--script default`). 
+
+Lorsqu'elle est utilisée, Nmap exécute un ensemble de scripts de la bibliothèque NSE (*Nmap Scripting Engine*) qui sont considérés comme utiles pour la découverte générale. Ces scripts permettent notamment de :
+* Détecter des vulnérabilités courantes.
+* Récupérer des informations plus détaillées sur les services en cours d'exécution (par exemple, des bannières spécifiques, des configurations de serveurs web, des versions de logiciels précis).
+* Identifier des configurations par défaut ou des faiblesses de sécurité basiques.",4.843,85,146,231,
+t04,factuelle,mistral:latest,1,0.0,Elle lance les scripts de la catégorie par défaut., L'option `-sC` de Nmap (Network Mapper) est utilisée pour exécuter des scripts de vulnérabilités par défaut lors d'une scan de réseau. Ces scripts sont conçus pour détecter les services et les vulnérabilités courantes sur un hôte cible. Il s'agit donc d'un outil utile pour la reconnaissance de réseaux et la sécurité informatique.,18.924,109,104,213,
+t04,factuelle,mistral:latest,2,0.0,Elle lance les scripts de la catégorie par défaut., L'option `-sC` de Nmap (Network Mapper) est utilisée pour exécuter des scripts de vulnérabilités par défaut lors d'une scan de réseau. Ces scripts sont conçus pour détecter les services et les vulnérabilités courantes sur un hôte cible. Il s'agit donc d'un outil utile pour la reconnaissance de réseaux et la sécurité informatique.,18.156,109,104,213,
+t04,factuelle,mistral:latest,3,0.0,Elle lance les scripts de la catégorie par défaut., L'option `-sC` de Nmap (Network Mapper) est utilisée pour exécuter des scripts de vulnérabilités par défaut lors d'une scan de réseau. Ces scripts sont conçus pour détecter les services et les vulnérabilités courantes sur un hôte cible. Il s'agit donc d'un outil utile pour la reconnaissance de réseaux et la sécurité informatique.,18.422,109,104,213,
+t04,factuelle,mistral:latest,4,0.0,Elle lance les scripts de la catégorie par défaut., L'option `-sC` de Nmap (Network Mapper) est utilisée pour exécuter des scripts de vulnérabilités par défaut lors d'une scan de réseau. Ces scripts sont conçus pour détecter les services et les vulnérabilités courantes sur un hôte cible. Il s'agit donc d'un outil utile pour la reconnaissance de réseaux et la sécurité informatique.,18.559,109,104,213,
+t04,factuelle,mistral:latest,5,0.0,Elle lance les scripts de la catégorie par défaut., L'option `-sC` de Nmap (Network Mapper) est utilisée pour exécuter des scripts de vulnérabilités par défaut lors d'une scan de réseau. Ces scripts sont conçus pour détecter les services et les vulnérabilités courantes sur un hôte cible. Il s'agit donc d'un outil utile pour la reconnaissance de réseaux et la sécurité informatique.,18.812,109,104,213,

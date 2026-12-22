@@ -99,26 +99,63 @@ def sauvegarder(lignes, nom_fichier):
 
 
 def afficher_bilan(lignes):
-    print("\n--- Bilan technique ---")
-    modeles = sorted(set(ligne["modele"] for ligne in lignes))
-    for modele in modeles:
-        donnees = [
+    print("\n--- Bilan statistique par question et modèle ---")
+
+    def normaliser_modele(nom):
+        nom = nom.lower()
+        if "gemini" in nom:
+            return "Gemini"
+        if "mistral" in nom:
+            return "Mistral"
+        return nom
+
+    groupes = sorted({
+        (ligne["question_id"], normaliser_modele(ligne["modele"]))
+        for ligne in lignes
+    })
+
+    for question_id, modele in groupes:
+        groupe = [
             ligne for ligne in lignes
-            if ligne["modele"] == modele and ligne["erreur"] == ""
+            if ligne["question_id"] == question_id
+            and normaliser_modele(ligne["modele"]) == modele
         ]
-        latences = [float(ligne["latence_s"]) for ligne in donnees]
+
+        reussies = [ligne for ligne in groupe if not ligne["erreur"]]
+        erreurs = len(groupe) - len(reussies)
+
+        latences = [
+            float(ligne["latence_s"])
+            for ligne in reussies
+            if ligne["latence_s"] not in ("", None)
+        ]
+
         tokens = [
             int(ligne["tokens_total"])
-            for ligne in donnees
+            for ligne in reussies
             if ligne["tokens_total"] not in ("", None)
         ]
-        print(f"\nModèle : {modele}")
-        print(f"Réponses obtenues : {len(donnees)}")
-        if latences:
-            print(f"Latence moyenne : {statistics.mean(latences):.2f} s")
-        if tokens:
-            print(f"Tokens moyens : {statistics.mean(tokens):.1f}")
 
+        print(f"\nQuestion : {question_id} | Modèle : {modele}")
+        print(f"Essais : {len(groupe)}")
+        print(f"Réponses obtenues : {len(reussies)}")
+        print(f"Erreurs techniques : {erreurs}")
+
+        if latences:
+            moyenne = statistics.mean(latences)
+            print(f"Latence moyenne : {moyenne:.2f} s")
+            if len(latences) >= 2:
+                print(f"Écart-type latence : {statistics.stdev(latences):.2f} s")
+            else:
+                print("Écart-type latence : non calculable (une seule mesure)")
+
+        if tokens:
+            moyenne = statistics.mean(tokens)
+            print(f"Tokens moyens : {moyenne:.1f}")
+            if len(tokens) >= 2:
+                print(f"Écart-type tokens : {statistics.stdev(tokens):.1f}")
+            else:
+                print("Écart-type tokens : non calculable (une seule mesure)")
 
 def main():
     parser = argparse.ArgumentParser(
